@@ -1,0 +1,4473 @@
+0001	Male Bulbasaur
+0001	Shiny Male Bulbasaur
+0001	Female Bulbasaur
+0001	Shiny Female Bulbasaur
+0002	Male Ivysaur
+0002	Shiny Male Ivysaur
+0002	Female Ivysaur
+0002	Shiny Female Ivysaur
+0003	Male Venusaur
+0003	Shiny Male Venusaur
+0003	Female Venusaur
+0003	Shiny Female Venusaur
+0003	Male Mega Venusaur
+0003	Shiny Male Mega Venusaur
+0003	Female Mega Venusaur
+0003	Shiny Female Mega Venusaur
+0004	Male Charmander
+0004	Shiny Male Charmander
+0004	Female Charmander
+0004	Shiny Female Charmander
+0005	Male Charmeleon
+0005	Shiny Male Charmeleon
+0005	Female Charmeleon
+0005	Shiny Female Charmeleon
+0006	Male Charizard
+0006	Shiny Male Charizard
+0006	Female Charizard
+0006	Shiny Female Charizard
+0006	Male Mega Charizard X
+0006	Shiny Male Mega Charizard X
+0006	Female Mega Charizard X
+0006	Shiny Female Mega Charizard X
+0006	Male Mega Charizard Y
+0006	Shiny Male Mega Charizard Y
+0006	Female Mega Charizard Y
+0006	Shiny Female Mega Charizard Y
+0007	Male Squirtle
+0007	Shiny Male Squirtle
+0007	Female Squirtle
+0007	Shiny Female Squirtle
+0008	Male Wartortle
+0008	Shiny Male Wartortle
+0008	Female Wartortle
+0008	Shiny Female Wartortle
+0009	Male Blastoise
+0009	Shiny Male Blastoise
+0009	Female Blastoise
+0009	Shiny Female Blastoise
+0009	Male Mega Blastoise
+0009	Shiny Male Mega Blastoise
+0009	Female Mega Blastoise
+0009	Shiny Female Mega Blastoise
+0010	Male Caterpie
+0010	Shiny Male Caterpie
+0010	Female Caterpie
+0010	Shiny Female Caterpie
+0011	Male Metapod
+0011	Shiny Male Metapod
+0011	Female Metapod
+0011	Shiny Female Metapod
+0012	Male Butterfree
+0012	Shiny Male Butterfree
+0012	Female Butterfree
+0012	Shiny Female Butterfree
+0013	Male Weedle
+0013	Shiny Male Weedle
+0013	Female Weedle
+0013	Shiny Female Weedle
+0014	Male Kakuna
+0014	Shiny Male Kakuna
+0014	Female Kakuna
+0014	Shiny Female Kakuna
+0015	Male Beedrill
+0015	Shiny Male Beedrill
+0015	Female Beedrill
+0015	Shiny Female Beedrill
+0015	Male Mega Beedrill
+0015	Shiny Male Mega Beedrill
+0015	Female Mega Beedrill
+0015	Shiny Female Mega Beedrill
+0016	Male Pidgey
+0016	Shiny Male Pidgey
+0016	Female Pidgey
+0016	Shiny Female Pidgey
+0017	Male Pidgeotto
+0017	Shiny Male Pidgeotto
+0017	Female Pidgeotto
+0017	Shiny Female Pidgeotto
+0018	Male Pidgeot
+0018	Shiny Male Pidgeot
+0018	Female Pidgeot
+0018	Shiny Female Pidgeot
+0018	Male Mega Pidgeot
+0018	Shiny Male Mega Pidgeot
+0018	Female Mega Pidgeot
+0018	Shiny Female Mega Pidgeot
+0019	Male Rattata
+0019	Shiny Male Rattata
+0019	Female Rattata
+0019	Shiny Female Rattata
+0019	Male Alolan Rattata
+0019	Shiny Male Alolan Rattata
+0019	Female Alolan Rattata
+0019	Shiny Female Alolan Rattata
+0020	Male Raticate
+0020	Shiny Male Raticate
+0020	Female Raticate
+0020	Shiny Female Raticate
+0020	Male Alolan Raticate
+0020	Shiny Male Alolan Raticate
+0020	Female Alolan Raticate
+0020	Shiny Female Alolan Raticate
+0021	Male Spearow
+0021	Shiny Male Spearow
+0021	Female Spearow
+0021	Shiny Female Spearow
+0022	Male Fearow
+0022	Shiny Male Fearow
+0022	Female Fearow
+0022	Shiny Female Fearow
+0023	Male Ekans
+0023	Shiny Male Ekans
+0023	Female Ekans
+0023	Shiny Female Ekans
+0024	Male Arbok
+0024	Shiny Male Arbok
+0024	Female Arbok
+0024	Shiny Female Arbok
+0025	Male Pikachu
+0025	Shiny Male Pikachu
+0025	Female Pikachu
+0025	Shiny Female Pikachu
+0025	Male Partner Pikachu
+0025	Shiny Male Partner Pikachu
+0025	Female Partner Pikachu
+0025	Shiny Female Partner Pikachu
+0026	Male Raichu
+0026	Shiny Male Raichu
+0026	Female Raichu
+0026	Shiny Female Raichu
+0026	Male Alolan Raichu
+0026	Shiny Male Alolan Raichu
+0026	Female Alolan Raichu
+0026	Shiny Female Alolan Raichu
+0027	Male Sandshrew
+0027	Shiny Male Sandshrew
+0027	Female Sandshrew
+0027	Shiny Female Sandshrew
+0027	Male Alolan Sandshrew
+0027	Shiny Male Alolan Sandshrew
+0027	Female Alolan Sandshrew
+0027	Shiny Female Alolan Sandshrew
+0028	Male Sandslash
+0028	Shiny Male Sandslash
+0028	Female Sandslash
+0028	Shiny Female Sandslash
+0028	Male Alolan Sandslash
+0028	Shiny Male Alolan Sandslash
+0028	Female Alolan Sandslash
+0028	Shiny Female Alolan Sandslash
+0029	Male Nidoran♀
+0029	Shiny Male Nidoran♀
+0029	Female Nidoran♀
+0029	Shiny Female Nidoran♀
+0030	Female Nidorina
+0030	Shiny Female Nidorina
+0031	Female Nidoqueen
+0031	Shiny Female Nidoqueen
+0032	Male Nidoran♂
+0032	Shiny Male Nidoran♂
+0032	Female Nidoran♂
+0032	Shiny Female Nidoran♂
+0033	Male Nidorino
+0033	Shiny Male Nidorino
+0034	Male Nidoking
+0034	Shiny Male Nidoking
+0035	Male Clefairy
+0035	Shiny Male Clefairy
+0035	Female Clefairy
+0035	Shiny Female Clefairy
+0036	Male Clefable
+0036	Shiny Male Clefable
+0036	Female Clefable
+0036	Shiny Female Clefable
+0037	Male Vulpix
+0037	Shiny Male Vulpix
+0037	Female Vulpix
+0037	Shiny Female Vulpix
+0037	Male Alolan Vulpix
+0037	Shiny Male Alolan Vulpix
+0037	Female Alolan Vulpix
+0037	Shiny Female Alolan Vulpix
+0038	Male Ninetales
+0038	Shiny Male Ninetales
+0038	Female Ninetales
+0038	Shiny Female Ninetales
+0038	Male Alolan Ninetales
+0038	Shiny Male Alolan Ninetales
+0038	Female Alolan Ninetales
+0038	Shiny Female Alolan Ninetales
+0039	Male Jigglypuff
+0039	Shiny Male Jigglypuff
+0039	Female Jigglypuff
+0039	Shiny Female Jigglypuff
+0040	Male Wigglytuff
+0040	Shiny Male Wigglytuff
+0040	Female Wigglytuff
+0040	Shiny Female Wigglytuff
+0041	Male Zubat
+0041	Shiny Male Zubat
+0041	Female Zubat
+0041	Shiny Female Zubat
+0042	Male Golbat
+0042	Shiny Male Golbat
+0042	Female Golbat
+0042	Shiny Female Golbat
+0043	Male Oddish
+0043	Shiny Male Oddish
+0043	Female Oddish
+0043	Shiny Female Oddish
+0044	Male Gloom
+0044	Shiny Male Gloom
+0044	Female Gloom
+0044	Shiny Female Gloom
+0045	Male Vileplume
+0045	Shiny Male Vileplume
+0045	Female Vileplume
+0045	Shiny Female Vileplume
+0046	Male Paras
+0046	Shiny Male Paras
+0046	Female Paras
+0046	Shiny Female Paras
+0047	Male Parasect
+0047	Shiny Male Parasect
+0047	Female Parasect
+0047	Shiny Female Parasect
+0048	Male Venonat
+0048	Shiny Male Venonat
+0048	Female Venonat
+0048	Shiny Female Venonat
+0049	Male Venomoth
+0049	Shiny Male Venomoth
+0049	Female Venomoth
+0049	Shiny Female Venomoth
+0050	Male Diglett
+0050	Shiny Male Diglett
+0050	Female Diglett
+0050	Shiny Female Diglett
+0050	Male Alolan Diglett
+0050	Shiny Male Alolan Diglett
+0050	Female Alolan Diglett
+0050	Shiny Female Alolan Diglett
+0051	Male Dugtrio
+0051	Shiny Male Dugtrio
+0051	Female Dugtrio
+0051	Shiny Female Dugtrio
+0051	Male Alolan Dugtrio
+0051	Shiny Male Alolan Dugtrio
+0051	Female Alolan Dugtrio
+0051	Shiny Female Alolan Dugtrio
+0052	Male Meowth
+0052	Shiny Male Meowth
+0052	Female Meowth
+0052	Shiny Female Meowth
+0052	Male Alolan Meowth
+0052	Shiny Male Alolan Meowth
+0052	Female Alolan Meowth
+0052	Shiny Female Alolan Meowth
+0052	Male Galarian Meowth
+0052	Shiny Male Galarian Meowth
+0052	Female Galarian Meowth
+0052	Shiny Female Galarian Meowth
+0053	Male Persian
+0053	Shiny Male Persian
+0053	Female Persian
+0053	Shiny Female Persian
+0053	Male Alolan Persian
+0053	Shiny Male Alolan Persian
+0053	Female Alolan Persian
+0053	Shiny Female Alolan Persian
+0054	Male Psyduck
+0054	Shiny Male Psyduck
+0054	Female Psyduck
+0054	Shiny Female Psyduck
+0055	Male Golduck
+0055	Shiny Male Golduck
+0055	Female Golduck
+0055	Shiny Female Golduck
+0056	Male Mankey
+0056	Shiny Male Mankey
+0056	Female Mankey
+0056	Shiny Female Mankey
+0057	Male Primeape
+0057	Shiny Male Primeape
+0057	Female Primeape
+0057	Shiny Female Primeape
+0058	Male Growlithe
+0058	Shiny Male Growlithe
+0058	Female Growlithe
+0058	Shiny Female Growlithe
+0058	Male Hisuian Growlithe
+0058	Shiny Male Hisuian Growlithe
+0058	Female Hisuian Growlithe
+0058	Shiny Female Hisuian Growlithe
+0059	Male Arcanine
+0059	Shiny Male Arcanine
+0059	Female Arcanine
+0059	Shiny Female Arcanine
+0059	Male Hisuian Arcanine
+0059	Shiny Male Hisuian Arcanine
+0059	Female Hisuian Arcanine
+0059	Shiny Female Hisuian Arcanine
+0060	Male Poliwag
+0060	Shiny Male Poliwag
+0060	Female Poliwag
+0060	Shiny Female Poliwag
+0061	Male Poliwhirl
+0061	Shiny Male Poliwhirl
+0061	Female Poliwhirl
+0061	Shiny Female Poliwhirl
+0062	Male Poliwrath
+0062	Shiny Male Poliwrath
+0062	Female Poliwrath
+0062	Shiny Female Poliwrath
+0063	Male Abra
+0063	Shiny Male Abra
+0063	Female Abra
+0063	Shiny Female Abra
+0064	Male Kadabra
+0064	Shiny Male Kadabra
+0064	Female Kadabra
+0064	Shiny Female Kadabra
+0065	Male Alakazam
+0065	Shiny Male Alakazam
+0065	Female Alakazam
+0065	Shiny Female Alakazam
+0065	Male Mega Alakazam
+0065	Shiny Male Mega Alakazam
+0065	Female Mega Alakazam
+0065	Shiny Female Mega Alakazam
+0066	Male Machop
+0066	Shiny Male Machop
+0066	Female Machop
+0066	Shiny Female Machop
+0067	Male Machoke
+0067	Shiny Male Machoke
+0067	Female Machoke
+0067	Shiny Female Machoke
+0068	Male Machamp
+0068	Shiny Male Machamp
+0068	Female Machamp
+0068	Shiny Female Machamp
+0069	Male Bellsprout
+0069	Shiny Male Bellsprout
+0069	Female Bellsprout
+0069	Shiny Female Bellsprout
+0070	Male Weepinbell
+0070	Shiny Male Weepinbell
+0070	Female Weepinbell
+0070	Shiny Female Weepinbell
+0071	Male Victreebel
+0071	Shiny Male Victreebel
+0071	Female Victreebel
+0071	Shiny Female Victreebel
+0071	Male Mega Victreebel
+0071	Shiny Male Mega Victreebel
+0071	Female Mega Victreebel
+0071	Shiny Female Mega Victreebel
+0072	Male Tentacool
+0072	Shiny Male Tentacool
+0072	Female Tentacool
+0072	Shiny Female Tentacool
+0073	Male Tentacruel
+0073	Shiny Male Tentacruel
+0073	Female Tentacruel
+0073	Shiny Female Tentacruel
+0074	Male Geodude
+0074	Shiny Male Geodude
+0074	Female Geodude
+0074	Shiny Female Geodude
+0074	Male Alolan Geodude
+0074	Shiny Male Alolan Geodude
+0074	Female Alolan Geodude
+0074	Shiny Female Alolan Geodude
+0075	Male Graveler
+0075	Shiny Male Graveler
+0075	Female Graveler
+0075	Shiny Female Graveler
+0075	Male Alolan Graveler
+0075	Shiny Male Alolan Graveler
+0075	Female Alolan Graveler
+0075	Shiny Female Alolan Graveler
+0076	Male Golem
+0076	Shiny Male Golem
+0076	Female Golem
+0076	Shiny Female Golem
+0076	Male Alolan Golem
+0076	Shiny Male Alolan Golem
+0076	Female Alolan Golem
+0076	Shiny Female Alolan Golem
+0077	Male Ponyta
+0077	Shiny Male Ponyta
+0077	Female Ponyta
+0077	Shiny Female Ponyta
+0077	Male Galarian Ponyta
+0077	Shiny Male Galarian Ponyta
+0077	Female Galarian Ponyta
+0077	Shiny Female Galarian Ponyta
+0078	Male Rapidash
+0078	Shiny Male Rapidash
+0078	Female Rapidash
+0078	Shiny Female Rapidash
+0078	Male Galarian Rapidash
+0078	Shiny Male Galarian Rapidash
+0078	Female Galarian Rapidash
+0078	Shiny Female Galarian Rapidash
+0079	Male Slowpoke
+0079	Shiny Male Slowpoke
+0079	Female Slowpoke
+0079	Shiny Female Slowpoke
+0079	Male Galarian Slowpoke
+0079	Shiny Male Galarian Slowpoke
+0079	Female Galarian Slowpoke
+0079	Shiny Female Galarian Slowpoke
+0080	Male Slowbro
+0080	Shiny Male Slowbro
+0080	Female Slowbro
+0080	Shiny Female Slowbro
+0080	Male Mega Slowbro
+0080	Shiny Male Mega Slowbro
+0080	Female Mega Slowbro
+0080	Shiny Female Mega Slowbro
+0080	Male Galarian Slowbro
+0080	Shiny Male Galarian Slowbro
+0080	Female Galarian Slowbro
+0080	Shiny Female Galarian Slowbro
+0081	Magnemite
+0082	Magneton
+0083	Male Farfetch'd
+0083	Shiny Male Farfetch'd
+0083	Female Farfetch'd
+0083	Shiny Female Farfetch'd
+0083	Male Galarian Farfetch'd
+0083	Shiny Male Galarian Farfetch'd
+0083	Female Galarian Farfetch'd
+0083	Shiny Female Galarian Farfetch'd
+0084	Male Doduo
+0084	Shiny Male Doduo
+0084	Female Doduo
+0084	Shiny Female Doduo
+0085	Male Dodrio
+0085	Shiny Male Dodrio
+0085	Female Dodrio
+0085	Shiny Female Dodrio
+0086	Male Seel
+0086	Shiny Male Seel
+0086	Female Seel
+0086	Shiny Female Seel
+0087	Male Dewgong
+0087	Shiny Male Dewgong
+0087	Female Dewgong
+0087	Shiny Female Dewgong
+0088	Male Grimer
+0088	Shiny Male Grimer
+0088	Female Grimer
+0088	Shiny Female Grimer
+0088	Male Alolan Grimer
+0088	Shiny Male Alolan Grimer
+0088	Female Alolan Grimer
+0088	Shiny Female Alolan Grimer
+0089	Male Muk
+0089	Shiny Male Muk
+0089	Female Muk
+0089	Shiny Female Muk
+0089	Male Alolan Muk
+0089	Shiny Male Alolan Muk
+0089	Female Alolan Muk
+0089	Shiny Female Alolan Muk
+0090	Male Shellder
+0090	Shiny Male Shellder
+0090	Female Shellder
+0090	Shiny Female Shellder
+0091	Male Cloyster
+0091	Shiny Male Cloyster
+0091	Female Cloyster
+0091	Shiny Female Cloyster
+0092	Male Gastly
+0092	Shiny Male Gastly
+0092	Female Gastly
+0092	Shiny Female Gastly
+0093	Male Haunter
+0093	Shiny Male Haunter
+0093	Female Haunter
+0093	Shiny Female Haunter
+0094	Male Gengar
+0094	Shiny Male Gengar
+0094	Female Gengar
+0094	Shiny Female Gengar
+0094	Male Mega Gengar
+0094	Shiny Male Mega Gengar
+0094	Female Mega Gengar
+0094	Shiny Female Mega Gengar
+0095	Male Onix
+0095	Shiny Male Onix
+0095	Female Onix
+0095	Shiny Female Onix
+0096	Male Drowzee
+0096	Shiny Male Drowzee
+0096	Female Drowzee
+0096	Shiny Female Drowzee
+0097	Male Hypno
+0097	Shiny Male Hypno
+0097	Female Hypno
+0097	Shiny Female Hypno
+0098	Male Krabby
+0098	Shiny Male Krabby
+0098	Female Krabby
+0098	Shiny Female Krabby
+0099	Male Kingler
+0099	Shiny Male Kingler
+0099	Female Kingler
+0099	Shiny Female Kingler
+0100	Voltorb
+0100	Male Hisuian Voltorb
+0100	Shiny Male Hisuian Voltorb
+0100	Female Hisuian Voltorb
+0100	Shiny Female Hisuian Voltorb
+0101	Electrode
+0101	Male Hisuian Electrode
+0101	Shiny Male Hisuian Electrode
+0101	Female Hisuian Electrode
+0101	Shiny Female Hisuian Electrode
+0102	Male Exeggcute
+0102	Shiny Male Exeggcute
+0102	Female Exeggcute
+0102	Shiny Female Exeggcute
+0103	Male Exeggutor
+0103	Shiny Male Exeggutor
+0103	Female Exeggutor
+0103	Shiny Female Exeggutor
+0103	Male Alolan Exeggutor
+0103	Shiny Male Alolan Exeggutor
+0103	Female Alolan Exeggutor
+0103	Shiny Female Alolan Exeggutor
+0104	Male Cubone
+0104	Shiny Male Cubone
+0104	Female Cubone
+0104	Shiny Female Cubone
+0105	Male Marowak
+0105	Shiny Male Marowak
+0105	Female Marowak
+0105	Shiny Female Marowak
+0105	Male Alolan Marowak
+0105	Shiny Male Alolan Marowak
+0105	Female Alolan Marowak
+0105	Shiny Female Alolan Marowak
+0106	Male Hitmonlee
+0106	Shiny Male Hitmonlee
+0107	Male Hitmonchan
+0107	Shiny Male Hitmonchan
+0108	Male Lickitung
+0108	Shiny Male Lickitung
+0108	Female Lickitung
+0108	Shiny Female Lickitung
+0109	Male Koffing
+0109	Shiny Male Koffing
+0109	Female Koffing
+0109	Shiny Female Koffing
+0110	Male Weezing
+0110	Shiny Male Weezing
+0110	Female Weezing
+0110	Shiny Female Weezing
+0110	Male Galarian Weezing
+0110	Shiny Male Galarian Weezing
+0110	Female Galarian Weezing
+0110	Shiny Female Galarian Weezing
+0111	Male Rhyhorn
+0111	Shiny Male Rhyhorn
+0111	Female Rhyhorn
+0111	Shiny Female Rhyhorn
+0112	Male Rhydon
+0112	Shiny Male Rhydon
+0112	Female Rhydon
+0112	Shiny Female Rhydon
+0113	Female Chansey
+0113	Shiny Female Chansey
+0114	Male Tangela
+0114	Shiny Male Tangela
+0114	Female Tangela
+0114	Shiny Female Tangela
+0115	Female Kangaskhan
+0115	Shiny Female Kangaskhan
+0115	Male Mega Kangaskhan
+0115	Shiny Male Mega Kangaskhan
+0115	Female Mega Kangaskhan
+0115	Shiny Female Mega Kangaskhan
+0116	Male Horsea
+0116	Shiny Male Horsea
+0116	Female Horsea
+0116	Shiny Female Horsea
+0117	Male Seadra
+0117	Shiny Male Seadra
+0117	Female Seadra
+0117	Shiny Female Seadra
+0118	Male Goldeen
+0118	Shiny Male Goldeen
+0118	Female Goldeen
+0118	Shiny Female Goldeen
+0119	Male Seaking
+0119	Shiny Male Seaking
+0119	Female Seaking
+0119	Shiny Female Seaking
+0120	Staryu
+0121	Starmie
+0121	Male Mega Starmie
+0121	Shiny Male Mega Starmie
+0121	Female Mega Starmie
+0121	Shiny Female Mega Starmie
+0122	Male Mr. Mime
+0122	Shiny Male Mr. Mime
+0122	Female Mr. Mime
+0122	Shiny Female Mr. Mime
+0122	Male Galarian Mr. Mime
+0122	Shiny Male Galarian Mr. Mime
+0122	Female Galarian Mr. Mime
+0122	Shiny Female Galarian Mr. Mime
+0123	Male Scyther
+0123	Shiny Male Scyther
+0123	Female Scyther
+0123	Shiny Female Scyther
+0124	Female Jynx
+0124	Shiny Female Jynx
+0125	Male Electabuzz
+0125	Shiny Male Electabuzz
+0125	Female Electabuzz
+0125	Shiny Female Electabuzz
+0126	Male Magmar
+0126	Shiny Male Magmar
+0126	Female Magmar
+0126	Shiny Female Magmar
+0127	Male Pinsir
+0127	Shiny Male Pinsir
+0127	Female Pinsir
+0127	Shiny Female Pinsir
+0127	Male Mega Pinsir
+0127	Shiny Male Mega Pinsir
+0127	Female Mega Pinsir
+0127	Shiny Female Mega Pinsir
+0128	Male Tauros
+0128	Shiny Male Tauros
+0128	Male Combat Breed
+0128	Shiny Male Combat Breed
+0128	Female Combat Breed
+0128	Shiny Female Combat Breed
+0128	Male Blaze Breed
+0128	Shiny Male Blaze Breed
+0128	Female Blaze Breed
+0128	Shiny Female Blaze Breed
+0128	Male Aqua Breed
+0128	Shiny Male Aqua Breed
+0128	Female Aqua Breed
+0128	Shiny Female Aqua Breed
+0129	Male Magikarp
+0129	Shiny Male Magikarp
+0129	Female Magikarp
+0129	Shiny Female Magikarp
+0130	Male Gyarados
+0130	Shiny Male Gyarados
+0130	Female Gyarados
+0130	Shiny Female Gyarados
+0130	Male Mega Gyarados
+0130	Shiny Male Mega Gyarados
+0130	Female Mega Gyarados
+0130	Shiny Female Mega Gyarados
+0131	Male Lapras
+0131	Shiny Male Lapras
+0131	Female Lapras
+0131	Shiny Female Lapras
+0132	Male Ditto
+0132	Shiny Male Ditto
+0132	Female Ditto
+0132	Shiny Female Ditto
+0133	Male Eevee
+0133	Shiny Male Eevee
+0133	Female Eevee
+0133	Shiny Female Eevee
+0133	Male Partner Eevee
+0133	Shiny Male Partner Eevee
+0133	Female Partner Eevee
+0133	Shiny Female Partner Eevee
+0134	Male Vaporeon
+0134	Shiny Male Vaporeon
+0134	Female Vaporeon
+0134	Shiny Female Vaporeon
+0135	Male Jolteon
+0135	Shiny Male Jolteon
+0135	Female Jolteon
+0135	Shiny Female Jolteon
+0136	Male Flareon
+0136	Shiny Male Flareon
+0136	Female Flareon
+0136	Shiny Female Flareon
+0137	Porygon
+0138	Male Omanyte
+0138	Shiny Male Omanyte
+0138	Female Omanyte
+0138	Shiny Female Omanyte
+0139	Male Omastar
+0139	Shiny Male Omastar
+0139	Female Omastar
+0139	Shiny Female Omastar
+0140	Male Kabuto
+0140	Shiny Male Kabuto
+0140	Female Kabuto
+0140	Shiny Female Kabuto
+0141	Male Kabutops
+0141	Shiny Male Kabutops
+0141	Female Kabutops
+0141	Shiny Female Kabutops
+0142	Male Aerodactyl
+0142	Shiny Male Aerodactyl
+0142	Female Aerodactyl
+0142	Shiny Female Aerodactyl
+0142	Male Mega Aerodactyl
+0142	Shiny Male Mega Aerodactyl
+0142	Female Mega Aerodactyl
+0142	Shiny Female Mega Aerodactyl
+0143	Male Snorlax
+0143	Shiny Male Snorlax
+0143	Female Snorlax
+0143	Shiny Female Snorlax
+0144	Articuno
+0144	Male Galarian Articuno
+0144	Shiny Male Galarian Articuno
+0144	Female Galarian Articuno
+0144	Shiny Female Galarian Articuno
+0145	Zapdos
+0145	Male Galarian Zapdos
+0145	Shiny Male Galarian Zapdos
+0145	Female Galarian Zapdos
+0145	Shiny Female Galarian Zapdos
+0146	Moltres
+0146	Male Galarian Moltres
+0146	Shiny Male Galarian Moltres
+0146	Female Galarian Moltres
+0146	Shiny Female Galarian Moltres
+0147	Male Dratini
+0147	Shiny Male Dratini
+0147	Female Dratini
+0147	Shiny Female Dratini
+0148	Male Dragonair
+0148	Shiny Male Dragonair
+0148	Female Dragonair
+0148	Shiny Female Dragonair
+0149	Male Dragonite
+0149	Shiny Male Dragonite
+0149	Female Dragonite
+0149	Shiny Female Dragonite
+0149	Male Mega Dragonite
+0149	Shiny Male Mega Dragonite
+0149	Female Mega Dragonite
+0149	Shiny Female Mega Dragonite
+0150	Mewtwo
+0150	Male Mega Mewtwo X
+0150	Shiny Male Mega Mewtwo X
+0150	Female Mega Mewtwo X
+0150	Shiny Female Mega Mewtwo X
+0150	Male Mega Mewtwo Y
+0150	Shiny Male Mega Mewtwo Y
+0150	Female Mega Mewtwo Y
+0150	Shiny Female Mega Mewtwo Y
+0151	Mew
+0152	Male Chikorita
+0152	Shiny Male Chikorita
+0152	Female Chikorita
+0152	Shiny Female Chikorita
+0153	Male Bayleef
+0153	Shiny Male Bayleef
+0153	Female Bayleef
+0153	Shiny Female Bayleef
+0154	Male Meganium
+0154	Shiny Male Meganium
+0154	Female Meganium
+0154	Shiny Female Meganium
+0155	Male Cyndaquil
+0155	Shiny Male Cyndaquil
+0155	Female Cyndaquil
+0155	Shiny Female Cyndaquil
+0156	Male Quilava
+0156	Shiny Male Quilava
+0156	Female Quilava
+0156	Shiny Female Quilava
+0157	Male Typhlosion
+0157	Shiny Male Typhlosion
+0157	Female Typhlosion
+0157	Shiny Female Typhlosion
+0157	Male Hisuian Typhlosion
+0157	Shiny Male Hisuian Typhlosion
+0157	Female Hisuian Typhlosion
+0157	Shiny Female Hisuian Typhlosion
+0158	Male Totodile
+0158	Shiny Male Totodile
+0158	Female Totodile
+0158	Shiny Female Totodile
+0159	Male Croconaw
+0159	Shiny Male Croconaw
+0159	Female Croconaw
+0159	Shiny Female Croconaw
+0160	Male Feraligatr
+0160	Shiny Male Feraligatr
+0160	Female Feraligatr
+0160	Shiny Female Feraligatr
+0161	Male Sentret
+0161	Shiny Male Sentret
+0161	Female Sentret
+0161	Shiny Female Sentret
+0162	Male Furret
+0162	Shiny Male Furret
+0162	Female Furret
+0162	Shiny Female Furret
+0163	Male Hoothoot
+0163	Shiny Male Hoothoot
+0163	Female Hoothoot
+0163	Shiny Female Hoothoot
+0164	Male Noctowl
+0164	Shiny Male Noctowl
+0164	Female Noctowl
+0164	Shiny Female Noctowl
+0165	Male Ledyba
+0165	Shiny Male Ledyba
+0165	Female Ledyba
+0165	Shiny Female Ledyba
+0166	Male Ledian
+0166	Shiny Male Ledian
+0166	Female Ledian
+0166	Shiny Female Ledian
+0167	Male Spinarak
+0167	Shiny Male Spinarak
+0167	Female Spinarak
+0167	Shiny Female Spinarak
+0168	Male Ariados
+0168	Shiny Male Ariados
+0168	Female Ariados
+0168	Shiny Female Ariados
+0169	Male Crobat
+0169	Shiny Male Crobat
+0169	Female Crobat
+0169	Shiny Female Crobat
+0170	Male Chinchou
+0170	Shiny Male Chinchou
+0170	Female Chinchou
+0170	Shiny Female Chinchou
+0171	Male Lanturn
+0171	Shiny Male Lanturn
+0171	Female Lanturn
+0171	Shiny Female Lanturn
+0172	Male Pichu
+0172	Shiny Male Pichu
+0172	Female Pichu
+0172	Shiny Female Pichu
+0173	Male Cleffa
+0173	Shiny Male Cleffa
+0173	Female Cleffa
+0173	Shiny Female Cleffa
+0174	Male Igglybuff
+0174	Shiny Male Igglybuff
+0174	Female Igglybuff
+0174	Shiny Female Igglybuff
+0175	Male Togepi
+0175	Shiny Male Togepi
+0175	Female Togepi
+0175	Shiny Female Togepi
+0176	Male Togetic
+0176	Shiny Male Togetic
+0176	Female Togetic
+0176	Shiny Female Togetic
+0177	Male Natu
+0177	Shiny Male Natu
+0177	Female Natu
+0177	Shiny Female Natu
+0178	Male Xatu
+0178	Shiny Male Xatu
+0178	Female Xatu
+0178	Shiny Female Xatu
+0179	Male Mareep
+0179	Shiny Male Mareep
+0179	Female Mareep
+0179	Shiny Female Mareep
+0180	Male Flaaffy
+0180	Shiny Male Flaaffy
+0180	Female Flaaffy
+0180	Shiny Female Flaaffy
+0181	Male Ampharos
+0181	Shiny Male Ampharos
+0181	Female Ampharos
+0181	Shiny Female Ampharos
+0181	Male Mega Ampharos
+0181	Shiny Male Mega Ampharos
+0181	Female Mega Ampharos
+0181	Shiny Female Mega Ampharos
+0182	Male Bellossom
+0182	Shiny Male Bellossom
+0182	Female Bellossom
+0182	Shiny Female Bellossom
+0183	Male Marill
+0183	Shiny Male Marill
+0183	Female Marill
+0183	Shiny Female Marill
+0184	Male Azumarill
+0184	Shiny Male Azumarill
+0184	Female Azumarill
+0184	Shiny Female Azumarill
+0185	Male Sudowoodo
+0185	Shiny Male Sudowoodo
+0185	Female Sudowoodo
+0185	Shiny Female Sudowoodo
+0186	Male Politoed
+0186	Shiny Male Politoed
+0186	Female Politoed
+0186	Shiny Female Politoed
+0187	Male Hoppip
+0187	Shiny Male Hoppip
+0187	Female Hoppip
+0187	Shiny Female Hoppip
+0188	Male Skiploom
+0188	Shiny Male Skiploom
+0188	Female Skiploom
+0188	Shiny Female Skiploom
+0189	Male Jumpluff
+0189	Shiny Male Jumpluff
+0189	Female Jumpluff
+0189	Shiny Female Jumpluff
+0190	Male Aipom
+0190	Shiny Male Aipom
+0190	Female Aipom
+0190	Shiny Female Aipom
+0191	Male Sunkern
+0191	Shiny Male Sunkern
+0191	Female Sunkern
+0191	Shiny Female Sunkern
+0192	Male Sunflora
+0192	Shiny Male Sunflora
+0192	Female Sunflora
+0192	Shiny Female Sunflora
+0193	Male Yanma
+0193	Shiny Male Yanma
+0193	Female Yanma
+0193	Shiny Female Yanma
+0194	Male Wooper
+0194	Shiny Male Wooper
+0194	Female Wooper
+0194	Shiny Female Wooper
+0194	Male Paldean Wooper
+0194	Shiny Male Paldean Wooper
+0194	Female Paldean Wooper
+0194	Shiny Female Paldean Wooper
+0195	Male Quagsire
+0195	Shiny Male Quagsire
+0195	Female Quagsire
+0195	Shiny Female Quagsire
+0196	Male Espeon
+0196	Shiny Male Espeon
+0196	Female Espeon
+0196	Shiny Female Espeon
+0197	Male Umbreon
+0197	Shiny Male Umbreon
+0197	Female Umbreon
+0197	Shiny Female Umbreon
+0198	Male Murkrow
+0198	Shiny Male Murkrow
+0198	Female Murkrow
+0198	Shiny Female Murkrow
+0199	Male Slowking
+0199	Shiny Male Slowking
+0199	Female Slowking
+0199	Shiny Female Slowking
+0199	Male Galarian Slowking
+0199	Shiny Male Galarian Slowking
+0199	Female Galarian Slowking
+0199	Shiny Female Galarian Slowking
+0200	Male Misdreavus
+0200	Shiny Male Misdreavus
+0200	Female Misdreavus
+0200	Shiny Female Misdreavus
+0201	Unown
+0202	Male Wobbuffet
+0202	Shiny Male Wobbuffet
+0202	Female Wobbuffet
+0202	Shiny Female Wobbuffet
+0203	Male Girafarig
+0203	Shiny Male Girafarig
+0203	Female Girafarig
+0203	Shiny Female Girafarig
+0204	Male Pineco
+0204	Shiny Male Pineco
+0204	Female Pineco
+0204	Shiny Female Pineco
+0205	Male Forretress
+0205	Shiny Male Forretress
+0205	Female Forretress
+0205	Shiny Female Forretress
+0206	Male Dunsparce
+0206	Shiny Male Dunsparce
+0206	Female Dunsparce
+0206	Shiny Female Dunsparce
+0207	Male Gligar
+0207	Shiny Male Gligar
+0207	Female Gligar
+0207	Shiny Female Gligar
+0208	Male Steelix
+0208	Shiny Male Steelix
+0208	Female Steelix
+0208	Shiny Female Steelix
+0208	Male Mega Steelix
+0208	Shiny Male Mega Steelix
+0208	Female Mega Steelix
+0208	Shiny Female Mega Steelix
+0209	Male Snubbull
+0209	Shiny Male Snubbull
+0209	Female Snubbull
+0209	Shiny Female Snubbull
+0210	Male Granbull
+0210	Shiny Male Granbull
+0210	Female Granbull
+0210	Shiny Female Granbull
+0211	Male Qwilfish
+0211	Shiny Male Qwilfish
+0211	Female Qwilfish
+0211	Shiny Female Qwilfish
+0211	Male Hisuian Qwilfish
+0211	Shiny Male Hisuian Qwilfish
+0211	Female Hisuian Qwilfish
+0211	Shiny Female Hisuian Qwilfish
+0212	Male Scizor
+0212	Shiny Male Scizor
+0212	Female Scizor
+0212	Shiny Female Scizor
+0212	Male Mega Scizor
+0212	Shiny Male Mega Scizor
+0212	Female Mega Scizor
+0212	Shiny Female Mega Scizor
+0213	Male Shuckle
+0213	Shiny Male Shuckle
+0213	Female Shuckle
+0213	Shiny Female Shuckle
+0214	Male Heracross
+0214	Shiny Male Heracross
+0214	Female Heracross
+0214	Shiny Female Heracross
+0214	Male Mega Heracross
+0214	Shiny Male Mega Heracross
+0214	Female Mega Heracross
+0214	Shiny Female Mega Heracross
+0215	Male Sneasel
+0215	Shiny Male Sneasel
+0215	Female Sneasel
+0215	Shiny Female Sneasel
+0215	Male Hisuian Sneasel
+0215	Shiny Male Hisuian Sneasel
+0215	Female Hisuian Sneasel
+0215	Shiny Female Hisuian Sneasel
+0216	Male Teddiursa
+0216	Shiny Male Teddiursa
+0216	Female Teddiursa
+0216	Shiny Female Teddiursa
+0217	Male Ursaring
+0217	Shiny Male Ursaring
+0217	Female Ursaring
+0217	Shiny Female Ursaring
+0218	Male Slugma
+0218	Shiny Male Slugma
+0218	Female Slugma
+0218	Shiny Female Slugma
+0219	Male Magcargo
+0219	Shiny Male Magcargo
+0219	Female Magcargo
+0219	Shiny Female Magcargo
+0220	Male Swinub
+0220	Shiny Male Swinub
+0220	Female Swinub
+0220	Shiny Female Swinub
+0221	Male Piloswine
+0221	Shiny Male Piloswine
+0221	Female Piloswine
+0221	Shiny Female Piloswine
+0222	Male Corsola
+0222	Shiny Male Corsola
+0222	Female Corsola
+0222	Shiny Female Corsola
+0222	Male Galarian Corsola
+0222	Shiny Male Galarian Corsola
+0222	Female Galarian Corsola
+0222	Shiny Female Galarian Corsola
+0223	Male Remoraid
+0223	Shiny Male Remoraid
+0223	Female Remoraid
+0223	Shiny Female Remoraid
+0224	Male Octillery
+0224	Shiny Male Octillery
+0224	Female Octillery
+0224	Shiny Female Octillery
+0225	Male Delibird
+0225	Shiny Male Delibird
+0225	Female Delibird
+0225	Shiny Female Delibird
+0226	Male Mantine
+0226	Shiny Male Mantine
+0226	Female Mantine
+0226	Shiny Female Mantine
+0227	Male Skarmory
+0227	Shiny Male Skarmory
+0227	Female Skarmory
+0227	Shiny Female Skarmory
+0228	Male Houndour
+0228	Shiny Male Houndour
+0228	Female Houndour
+0228	Shiny Female Houndour
+0229	Male Houndoom
+0229	Shiny Male Houndoom
+0229	Female Houndoom
+0229	Shiny Female Houndoom
+0229	Male Mega Houndoom
+0229	Shiny Male Mega Houndoom
+0229	Female Mega Houndoom
+0229	Shiny Female Mega Houndoom
+0230	Male Kingdra
+0230	Shiny Male Kingdra
+0230	Female Kingdra
+0230	Shiny Female Kingdra
+0231	Male Phanpy
+0231	Shiny Male Phanpy
+0231	Female Phanpy
+0231	Shiny Female Phanpy
+0232	Male Donphan
+0232	Shiny Male Donphan
+0232	Female Donphan
+0232	Shiny Female Donphan
+0233	Porygon2
+0234	Male Stantler
+0234	Shiny Male Stantler
+0234	Female Stantler
+0234	Shiny Female Stantler
+0235	Male Smeargle
+0235	Shiny Male Smeargle
+0235	Female Smeargle
+0235	Shiny Female Smeargle
+0236	Male Tyrogue
+0236	Shiny Male Tyrogue
+0237	Male Hitmontop
+0237	Shiny Male Hitmontop
+0238	Female Smoochum
+0238	Shiny Female Smoochum
+0239	Male Elekid
+0239	Shiny Male Elekid
+0239	Female Elekid
+0239	Shiny Female Elekid
+0240	Male Magby
+0240	Shiny Male Magby
+0240	Female Magby
+0240	Shiny Female Magby
+0241	Female Miltank
+0241	Shiny Female Miltank
+0242	Female Blissey
+0242	Shiny Female Blissey
+0243	Raikou
+0244	Entei
+0245	Suicune
+0246	Male Larvitar
+0246	Shiny Male Larvitar
+0246	Female Larvitar
+0246	Shiny Female Larvitar
+0247	Male Pupitar
+0247	Shiny Male Pupitar
+0247	Female Pupitar
+0247	Shiny Female Pupitar
+0248	Male Tyranitar
+0248	Shiny Male Tyranitar
+0248	Female Tyranitar
+0248	Shiny Female Tyranitar
+0248	Male Mega Tyranitar
+0248	Shiny Male Mega Tyranitar
+0248	Female Mega Tyranitar
+0248	Shiny Female Mega Tyranitar
+0249	Lugia
+0250	Ho-oh
+0251	Celebi
+0252	Male Treecko
+0252	Shiny Male Treecko
+0252	Female Treecko
+0252	Shiny Female Treecko
+0253	Male Grovyle
+0253	Shiny Male Grovyle
+0253	Female Grovyle
+0253	Shiny Female Grovyle
+0254	Male Sceptile
+0254	Shiny Male Sceptile
+0254	Female Sceptile
+0254	Shiny Female Sceptile
+0254	Male Mega Sceptile
+0254	Shiny Male Mega Sceptile
+0254	Female Mega Sceptile
+0254	Shiny Female Mega Sceptile
+0255	Male Torchic
+0255	Shiny Male Torchic
+0255	Female Torchic
+0255	Shiny Female Torchic
+0256	Male Combusken
+0256	Shiny Male Combusken
+0256	Female Combusken
+0256	Shiny Female Combusken
+0257	Male Blaziken
+0257	Shiny Male Blaziken
+0257	Female Blaziken
+0257	Shiny Female Blaziken
+0257	Male Mega Blaziken
+0257	Shiny Male Mega Blaziken
+0257	Female Mega Blaziken
+0257	Shiny Female Mega Blaziken
+0258	Male Mudkip
+0258	Shiny Male Mudkip
+0258	Female Mudkip
+0258	Shiny Female Mudkip
+0259	Male Marshtomp
+0259	Shiny Male Marshtomp
+0259	Female Marshtomp
+0259	Shiny Female Marshtomp
+0260	Male Swampert
+0260	Shiny Male Swampert
+0260	Female Swampert
+0260	Shiny Female Swampert
+0260	Male Mega Swampert
+0260	Shiny Male Mega Swampert
+0260	Female Mega Swampert
+0260	Shiny Female Mega Swampert
+0261	Male Poochyena
+0261	Shiny Male Poochyena
+0261	Female Poochyena
+0261	Shiny Female Poochyena
+0262	Male Mightyena
+0262	Shiny Male Mightyena
+0262	Female Mightyena
+0262	Shiny Female Mightyena
+0263	Male Zigzagoon
+0263	Shiny Male Zigzagoon
+0263	Female Zigzagoon
+0263	Shiny Female Zigzagoon
+0263	Male Galarian Zigzagoon
+0263	Shiny Male Galarian Zigzagoon
+0263	Female Galarian Zigzagoon
+0263	Shiny Female Galarian Zigzagoon
+0264	Male Linoone
+0264	Shiny Male Linoone
+0264	Female Linoone
+0264	Shiny Female Linoone
+0264	Male Galarian Linoone
+0264	Shiny Male Galarian Linoone
+0264	Female Galarian Linoone
+0264	Shiny Female Galarian Linoone
+0265	Male Wurmple
+0265	Shiny Male Wurmple
+0265	Female Wurmple
+0265	Shiny Female Wurmple
+0266	Male Silcoon
+0266	Shiny Male Silcoon
+0266	Female Silcoon
+0266	Shiny Female Silcoon
+0267	Male Beautifly
+0267	Shiny Male Beautifly
+0267	Female Beautifly
+0267	Shiny Female Beautifly
+0268	Male Cascoon
+0268	Shiny Male Cascoon
+0268	Female Cascoon
+0268	Shiny Female Cascoon
+0269	Male Dustox
+0269	Shiny Male Dustox
+0269	Female Dustox
+0269	Shiny Female Dustox
+0270	Male Lotad
+0270	Shiny Male Lotad
+0270	Female Lotad
+0270	Shiny Female Lotad
+0271	Male Lombre
+0271	Shiny Male Lombre
+0271	Female Lombre
+0271	Shiny Female Lombre
+0272	Male Ludicolo
+0272	Shiny Male Ludicolo
+0272	Female Ludicolo
+0272	Shiny Female Ludicolo
+0273	Male Seedot
+0273	Shiny Male Seedot
+0273	Female Seedot
+0273	Shiny Female Seedot
+0274	Male Nuzleaf
+0274	Shiny Male Nuzleaf
+0274	Female Nuzleaf
+0274	Shiny Female Nuzleaf
+0275	Male Shiftry
+0275	Shiny Male Shiftry
+0275	Female Shiftry
+0275	Shiny Female Shiftry
+0276	Male Taillow
+0276	Shiny Male Taillow
+0276	Female Taillow
+0276	Shiny Female Taillow
+0277	Male Swellow
+0277	Shiny Male Swellow
+0277	Female Swellow
+0277	Shiny Female Swellow
+0278	Male Wingull
+0278	Shiny Male Wingull
+0278	Female Wingull
+0278	Shiny Female Wingull
+0279	Male Pelipper
+0279	Shiny Male Pelipper
+0279	Female Pelipper
+0279	Shiny Female Pelipper
+0280	Male Ralts
+0280	Shiny Male Ralts
+0280	Female Ralts
+0280	Shiny Female Ralts
+0281	Male Kirlia
+0281	Shiny Male Kirlia
+0281	Female Kirlia
+0281	Shiny Female Kirlia
+0282	Male Gardevoir
+0282	Shiny Male Gardevoir
+0282	Female Gardevoir
+0282	Shiny Female Gardevoir
+0282	Male Mega Gardevoir
+0282	Shiny Male Mega Gardevoir
+0282	Female Mega Gardevoir
+0282	Shiny Female Mega Gardevoir
+0283	Male Surskit
+0283	Shiny Male Surskit
+0283	Female Surskit
+0283	Shiny Female Surskit
+0284	Male Masquerain
+0284	Shiny Male Masquerain
+0284	Female Masquerain
+0284	Shiny Female Masquerain
+0285	Male Shroomish
+0285	Shiny Male Shroomish
+0285	Female Shroomish
+0285	Shiny Female Shroomish
+0286	Male Breloom
+0286	Shiny Male Breloom
+0286	Female Breloom
+0286	Shiny Female Breloom
+0287	Male Slakoth
+0287	Shiny Male Slakoth
+0287	Female Slakoth
+0287	Shiny Female Slakoth
+0288	Male Vigoroth
+0288	Shiny Male Vigoroth
+0288	Female Vigoroth
+0288	Shiny Female Vigoroth
+0289	Male Slaking
+0289	Shiny Male Slaking
+0289	Female Slaking
+0289	Shiny Female Slaking
+0290	Male Nincada
+0290	Shiny Male Nincada
+0290	Female Nincada
+0290	Shiny Female Nincada
+0291	Male Ninjask
+0291	Shiny Male Ninjask
+0291	Female Ninjask
+0291	Shiny Female Ninjask
+0292	Shedinja
+0293	Male Whismur
+0293	Shiny Male Whismur
+0293	Female Whismur
+0293	Shiny Female Whismur
+0294	Male Loudred
+0294	Shiny Male Loudred
+0294	Female Loudred
+0294	Shiny Female Loudred
+0295	Male Exploud
+0295	Shiny Male Exploud
+0295	Female Exploud
+0295	Shiny Female Exploud
+0296	Male Makuhita
+0296	Shiny Male Makuhita
+0296	Female Makuhita
+0296	Shiny Female Makuhita
+0297	Male Hariyama
+0297	Shiny Male Hariyama
+0297	Female Hariyama
+0297	Shiny Female Hariyama
+0298	Male Azurill
+0298	Shiny Male Azurill
+0298	Female Azurill
+0298	Shiny Female Azurill
+0299	Male Nosepass
+0299	Shiny Male Nosepass
+0299	Female Nosepass
+0299	Shiny Female Nosepass
+0300	Male Skitty
+0300	Shiny Male Skitty
+0300	Female Skitty
+0300	Shiny Female Skitty
+0301	Male Delcatty
+0301	Shiny Male Delcatty
+0301	Female Delcatty
+0301	Shiny Female Delcatty
+0302	Male Sableye
+0302	Shiny Male Sableye
+0302	Female Sableye
+0302	Shiny Female Sableye
+0302	Male Mega Sableye
+0302	Shiny Male Mega Sableye
+0302	Female Mega Sableye
+0302	Shiny Female Mega Sableye
+0303	Male Mawile
+0303	Shiny Male Mawile
+0303	Female Mawile
+0303	Shiny Female Mawile
+0303	Male Mega Mawile
+0303	Shiny Male Mega Mawile
+0303	Female Mega Mawile
+0303	Shiny Female Mega Mawile
+0304	Male Aron
+0304	Shiny Male Aron
+0304	Female Aron
+0304	Shiny Female Aron
+0305	Male Lairon
+0305	Shiny Male Lairon
+0305	Female Lairon
+0305	Shiny Female Lairon
+0306	Male Aggron
+0306	Shiny Male Aggron
+0306	Female Aggron
+0306	Shiny Female Aggron
+0306	Male Mega Aggron
+0306	Shiny Male Mega Aggron
+0306	Female Mega Aggron
+0306	Shiny Female Mega Aggron
+0307	Male Meditite
+0307	Shiny Male Meditite
+0307	Female Meditite
+0307	Shiny Female Meditite
+0308	Male Medicham
+0308	Shiny Male Medicham
+0308	Female Medicham
+0308	Shiny Female Medicham
+0308	Male Mega Medicham
+0308	Shiny Male Mega Medicham
+0308	Female Mega Medicham
+0308	Shiny Female Mega Medicham
+0309	Male Electrike
+0309	Shiny Male Electrike
+0309	Female Electrike
+0309	Shiny Female Electrike
+0310	Male Manectric
+0310	Shiny Male Manectric
+0310	Female Manectric
+0310	Shiny Female Manectric
+0310	Male Mega Manectric
+0310	Shiny Male Mega Manectric
+0310	Female Mega Manectric
+0310	Shiny Female Mega Manectric
+0311	Male Plusle
+0311	Shiny Male Plusle
+0311	Female Plusle
+0311	Shiny Female Plusle
+0312	Male Minun
+0312	Shiny Male Minun
+0312	Female Minun
+0312	Shiny Female Minun
+0313	Male Volbeat
+0313	Shiny Male Volbeat
+0314	Female Illumise
+0314	Shiny Female Illumise
+0315	Male Roselia
+0315	Shiny Male Roselia
+0315	Female Roselia
+0315	Shiny Female Roselia
+0316	Male Gulpin
+0316	Shiny Male Gulpin
+0316	Female Gulpin
+0316	Shiny Female Gulpin
+0317	Male Swalot
+0317	Shiny Male Swalot
+0317	Female Swalot
+0317	Shiny Female Swalot
+0318	Male Carvanha
+0318	Shiny Male Carvanha
+0318	Female Carvanha
+0318	Shiny Female Carvanha
+0319	Male Sharpedo
+0319	Shiny Male Sharpedo
+0319	Female Sharpedo
+0319	Shiny Female Sharpedo
+0319	Male Mega Sharpedo
+0319	Shiny Male Mega Sharpedo
+0319	Female Mega Sharpedo
+0319	Shiny Female Mega Sharpedo
+0320	Male Wailmer
+0320	Shiny Male Wailmer
+0320	Female Wailmer
+0320	Shiny Female Wailmer
+0321	Male Wailord
+0321	Shiny Male Wailord
+0321	Female Wailord
+0321	Shiny Female Wailord
+0322	Male Numel
+0322	Shiny Male Numel
+0322	Female Numel
+0322	Shiny Female Numel
+0323	Male Camerupt
+0323	Shiny Male Camerupt
+0323	Female Camerupt
+0323	Shiny Female Camerupt
+0323	Male Mega Camerupt
+0323	Shiny Male Mega Camerupt
+0323	Female Mega Camerupt
+0323	Shiny Female Mega Camerupt
+0324	Male Torkoal
+0324	Shiny Male Torkoal
+0324	Female Torkoal
+0324	Shiny Female Torkoal
+0325	Male Spoink
+0325	Shiny Male Spoink
+0325	Female Spoink
+0325	Shiny Female Spoink
+0326	Male Grumpig
+0326	Shiny Male Grumpig
+0326	Female Grumpig
+0326	Shiny Female Grumpig
+0327	Male Spinda
+0327	Shiny Male Spinda
+0327	Female Spinda
+0327	Shiny Female Spinda
+0328	Male Trapinch
+0328	Shiny Male Trapinch
+0328	Female Trapinch
+0328	Shiny Female Trapinch
+0329	Male Vibrava
+0329	Shiny Male Vibrava
+0329	Female Vibrava
+0329	Shiny Female Vibrava
+0330	Male Flygon
+0330	Shiny Male Flygon
+0330	Female Flygon
+0330	Shiny Female Flygon
+0331	Male Cacnea
+0331	Shiny Male Cacnea
+0331	Female Cacnea
+0331	Shiny Female Cacnea
+0332	Male Cacturne
+0332	Shiny Male Cacturne
+0332	Female Cacturne
+0332	Shiny Female Cacturne
+0333	Male Swablu
+0333	Shiny Male Swablu
+0333	Female Swablu
+0333	Shiny Female Swablu
+0334	Male Altaria
+0334	Shiny Male Altaria
+0334	Female Altaria
+0334	Shiny Female Altaria
+0334	Male Mega Altaria
+0334	Shiny Male Mega Altaria
+0334	Female Mega Altaria
+0334	Shiny Female Mega Altaria
+0335	Male Zangoose
+0335	Shiny Male Zangoose
+0335	Female Zangoose
+0335	Shiny Female Zangoose
+0336	Male Seviper
+0336	Shiny Male Seviper
+0336	Female Seviper
+0336	Shiny Female Seviper
+0337	Lunatone
+0338	Solrock
+0339	Male Barboach
+0339	Shiny Male Barboach
+0339	Female Barboach
+0339	Shiny Female Barboach
+0340	Male Whiscash
+0340	Shiny Male Whiscash
+0340	Female Whiscash
+0340	Shiny Female Whiscash
+0341	Male Corphish
+0341	Shiny Male Corphish
+0341	Female Corphish
+0341	Shiny Female Corphish
+0342	Male Crawdaunt
+0342	Shiny Male Crawdaunt
+0342	Female Crawdaunt
+0342	Shiny Female Crawdaunt
+0343	Baltoy
+0344	Claydol
+0345	Male Lileep
+0345	Shiny Male Lileep
+0345	Female Lileep
+0345	Shiny Female Lileep
+0346	Male Cradily
+0346	Shiny Male Cradily
+0346	Female Cradily
+0346	Shiny Female Cradily
+0347	Male Anorith
+0347	Shiny Male Anorith
+0347	Female Anorith
+0347	Shiny Female Anorith
+0348	Male Armaldo
+0348	Shiny Male Armaldo
+0348	Female Armaldo
+0348	Shiny Female Armaldo
+0349	Male Feebas
+0349	Shiny Male Feebas
+0349	Female Feebas
+0349	Shiny Female Feebas
+0350	Male Milotic
+0350	Shiny Male Milotic
+0350	Female Milotic
+0350	Shiny Female Milotic
+0351	Male Castform
+0351	Shiny Male Castform
+0351	Female Castform
+0351	Shiny Female Castform
+0351	Male Sunny Form
+0351	Shiny Male Sunny Form
+0351	Female Sunny Form
+0351	Shiny Female Sunny Form
+0351	Male Rainy Form
+0351	Shiny Male Rainy Form
+0351	Female Rainy Form
+0351	Shiny Female Rainy Form
+0351	Male Snowy Form
+0351	Shiny Male Snowy Form
+0351	Female Snowy Form
+0351	Shiny Female Snowy Form
+0352	Male Kecleon
+0352	Shiny Male Kecleon
+0352	Female Kecleon
+0352	Shiny Female Kecleon
+0353	Male Shuppet
+0353	Shiny Male Shuppet
+0353	Female Shuppet
+0353	Shiny Female Shuppet
+0354	Male Banette
+0354	Shiny Male Banette
+0354	Female Banette
+0354	Shiny Female Banette
+0354	Male Mega Banette
+0354	Shiny Male Mega Banette
+0354	Female Mega Banette
+0354	Shiny Female Mega Banette
+0355	Male Duskull
+0355	Shiny Male Duskull
+0355	Female Duskull
+0355	Shiny Female Duskull
+0356	Male Dusclops
+0356	Shiny Male Dusclops
+0356	Female Dusclops
+0356	Shiny Female Dusclops
+0357	Male Tropius
+0357	Shiny Male Tropius
+0357	Female Tropius
+0357	Shiny Female Tropius
+0358	Male Chimecho
+0358	Shiny Male Chimecho
+0358	Female Chimecho
+0358	Shiny Female Chimecho
+0359	Male Absol
+0359	Shiny Male Absol
+0359	Female Absol
+0359	Shiny Female Absol
+0359	Male Mega Absol
+0359	Shiny Male Mega Absol
+0359	Female Mega Absol
+0359	Shiny Female Mega Absol
+0360	Male Wynaut
+0360	Shiny Male Wynaut
+0360	Female Wynaut
+0360	Shiny Female Wynaut
+0361	Male Snorunt
+0361	Shiny Male Snorunt
+0361	Female Snorunt
+0361	Shiny Female Snorunt
+0362	Male Glalie
+0362	Shiny Male Glalie
+0362	Female Glalie
+0362	Shiny Female Glalie
+0362	Male Mega Glalie
+0362	Shiny Male Mega Glalie
+0362	Female Mega Glalie
+0362	Shiny Female Mega Glalie
+0363	Male Spheal
+0363	Shiny Male Spheal
+0363	Female Spheal
+0363	Shiny Female Spheal
+0364	Male Sealeo
+0364	Shiny Male Sealeo
+0364	Female Sealeo
+0364	Shiny Female Sealeo
+0365	Male Walrein
+0365	Shiny Male Walrein
+0365	Female Walrein
+0365	Shiny Female Walrein
+0366	Male Clamperl
+0366	Shiny Male Clamperl
+0366	Female Clamperl
+0366	Shiny Female Clamperl
+0367	Male Huntail
+0367	Shiny Male Huntail
+0367	Female Huntail
+0367	Shiny Female Huntail
+0368	Male Gorebyss
+0368	Shiny Male Gorebyss
+0368	Female Gorebyss
+0368	Shiny Female Gorebyss
+0369	Male Relicanth
+0369	Shiny Male Relicanth
+0369	Female Relicanth
+0369	Shiny Female Relicanth
+0370	Male Luvdisc
+0370	Shiny Male Luvdisc
+0370	Female Luvdisc
+0370	Shiny Female Luvdisc
+0371	Male Bagon
+0371	Shiny Male Bagon
+0371	Female Bagon
+0371	Shiny Female Bagon
+0372	Male Shelgon
+0372	Shiny Male Shelgon
+0372	Female Shelgon
+0372	Shiny Female Shelgon
+0373	Male Salamence
+0373	Shiny Male Salamence
+0373	Female Salamence
+0373	Shiny Female Salamence
+0373	Male Mega Salamence
+0373	Shiny Male Mega Salamence
+0373	Female Mega Salamence
+0373	Shiny Female Mega Salamence
+0374	Beldum
+0375	Metang
+0376	Metagross
+0376	Male Mega Metagross
+0376	Shiny Male Mega Metagross
+0376	Female Mega Metagross
+0376	Shiny Female Mega Metagross
+0377	Regirock
+0378	Regice
+0379	Registeel
+0380	Female Latias
+0380	Shiny Female Latias
+0380	Male Mega Latias
+0380	Shiny Male Mega Latias
+0380	Female Mega Latias
+0380	Shiny Female Mega Latias
+0381	Male Latios
+0381	Shiny Male Latios
+0381	Female Latios
+0381	Shiny Female Latios
+0381	Male Mega Latios
+0381	Shiny Male Mega Latios
+0381	Female Mega Latios
+0381	Shiny Female Mega Latios
+0382	Kyogre
+0382	Male Primal Kyogre
+0382	Shiny Male Primal Kyogre
+0382	Female Primal Kyogre
+0382	Shiny Female Primal Kyogre
+0383	Groudon
+0383	Male Primal Groudon
+0383	Shiny Male Primal Groudon
+0383	Female Primal Groudon
+0383	Shiny Female Primal Groudon
+0384	Rayquaza
+0384	Male Mega Rayquaza
+0384	Shiny Male Mega Rayquaza
+0384	Female Mega Rayquaza
+0384	Shiny Female Mega Rayquaza
+0385	Jirachi
+0386	Deoxys
+0386	Male Normal Forme
+0386	Shiny Male Normal Forme
+0386	Female Normal Forme
+0386	Shiny Female Normal Forme
+0386	Male Attack Forme
+0386	Shiny Male Attack Forme
+0386	Female Attack Forme
+0386	Shiny Female Attack Forme
+0386	Male Defense Forme
+0386	Shiny Male Defense Forme
+0386	Female Defense Forme
+0386	Shiny Female Defense Forme
+0386	Male Speed Forme
+0386	Shiny Male Speed Forme
+0386	Female Speed Forme
+0386	Shiny Female Speed Forme
+0387	Male Turtwig
+0387	Shiny Male Turtwig
+0387	Female Turtwig
+0387	Shiny Female Turtwig
+0388	Male Grotle
+0388	Shiny Male Grotle
+0388	Female Grotle
+0388	Shiny Female Grotle
+0389	Male Torterra
+0389	Shiny Male Torterra
+0389	Female Torterra
+0389	Shiny Female Torterra
+0390	Male Chimchar
+0390	Shiny Male Chimchar
+0390	Female Chimchar
+0390	Shiny Female Chimchar
+0391	Male Monferno
+0391	Shiny Male Monferno
+0391	Female Monferno
+0391	Shiny Female Monferno
+0392	Male Infernape
+0392	Shiny Male Infernape
+0392	Female Infernape
+0392	Shiny Female Infernape
+0393	Male Piplup
+0393	Shiny Male Piplup
+0393	Female Piplup
+0393	Shiny Female Piplup
+0394	Male Prinplup
+0394	Shiny Male Prinplup
+0394	Female Prinplup
+0394	Shiny Female Prinplup
+0395	Male Empoleon
+0395	Shiny Male Empoleon
+0395	Female Empoleon
+0395	Shiny Female Empoleon
+0396	Male Starly
+0396	Shiny Male Starly
+0396	Female Starly
+0396	Shiny Female Starly
+0397	Male Staravia
+0397	Shiny Male Staravia
+0397	Female Staravia
+0397	Shiny Female Staravia
+0398	Male Staraptor
+0398	Shiny Male Staraptor
+0398	Female Staraptor
+0398	Shiny Female Staraptor
+0399	Male Bidoof
+0399	Shiny Male Bidoof
+0399	Female Bidoof
+0399	Shiny Female Bidoof
+0400	Male Bibarel
+0400	Shiny Male Bibarel
+0400	Female Bibarel
+0400	Shiny Female Bibarel
+0401	Male Kricketot
+0401	Shiny Male Kricketot
+0401	Female Kricketot
+0401	Shiny Female Kricketot
+0402	Male Kricketune
+0402	Shiny Male Kricketune
+0402	Female Kricketune
+0402	Shiny Female Kricketune
+0403	Male Shinx
+0403	Shiny Male Shinx
+0403	Female Shinx
+0403	Shiny Female Shinx
+0404	Male Luxio
+0404	Shiny Male Luxio
+0404	Female Luxio
+0404	Shiny Female Luxio
+0405	Male Luxray
+0405	Shiny Male Luxray
+0405	Female Luxray
+0405	Shiny Female Luxray
+0406	Male Budew
+0406	Shiny Male Budew
+0406	Female Budew
+0406	Shiny Female Budew
+0407	Male Roserade
+0407	Shiny Male Roserade
+0407	Female Roserade
+0407	Shiny Female Roserade
+0408	Male Cranidos
+0408	Shiny Male Cranidos
+0408	Female Cranidos
+0408	Shiny Female Cranidos
+0409	Male Rampardos
+0409	Shiny Male Rampardos
+0409	Female Rampardos
+0409	Shiny Female Rampardos
+0410	Male Shieldon
+0410	Shiny Male Shieldon
+0410	Female Shieldon
+0410	Shiny Female Shieldon
+0411	Male Bastiodon
+0411	Shiny Male Bastiodon
+0411	Female Bastiodon
+0411	Shiny Female Bastiodon
+0412	Male Burmy
+0412	Shiny Male Burmy
+0412	Female Burmy
+0412	Shiny Female Burmy
+0412	Male Plant Cloak
+0412	Shiny Male Plant Cloak
+0412	Female Plant Cloak
+0412	Shiny Female Plant Cloak
+0412	Male Sandy Cloak
+0412	Shiny Male Sandy Cloak
+0412	Female Sandy Cloak
+0412	Shiny Female Sandy Cloak
+0412	Male Trash Cloak
+0412	Shiny Male Trash Cloak
+0412	Female Trash Cloak
+0412	Shiny Female Trash Cloak
+0413	Female Wormadam
+0413	Shiny Female Wormadam
+0413	Male Plant Cloak
+0413	Shiny Male Plant Cloak
+0413	Female Plant Cloak
+0413	Shiny Female Plant Cloak
+0413	Male Sandy Cloak
+0413	Shiny Male Sandy Cloak
+0413	Female Sandy Cloak
+0413	Shiny Female Sandy Cloak
+0413	Male Trash Cloak
+0413	Shiny Male Trash Cloak
+0413	Female Trash Cloak
+0413	Shiny Female Trash Cloak
+0414	Male Mothim
+0414	Shiny Male Mothim
+0415	Male Combee
+0415	Shiny Male Combee
+0415	Female Combee
+0415	Shiny Female Combee
+0416	Female Vespiquen
+0416	Shiny Female Vespiquen
+0417	Male Pachirisu
+0417	Shiny Male Pachirisu
+0417	Female Pachirisu
+0417	Shiny Female Pachirisu
+0418	Male Buizel
+0418	Shiny Male Buizel
+0418	Female Buizel
+0418	Shiny Female Buizel
+0419	Male Floatzel
+0419	Shiny Male Floatzel
+0419	Female Floatzel
+0419	Shiny Female Floatzel
+0420	Male Cherubi
+0420	Shiny Male Cherubi
+0420	Female Cherubi
+0420	Shiny Female Cherubi
+0421	Male Cherrim
+0421	Shiny Male Cherrim
+0421	Female Cherrim
+0421	Shiny Female Cherrim
+0422	Male Shellos
+0422	Shiny Male Shellos
+0422	Female Shellos
+0422	Shiny Female Shellos
+0423	Male Gastrodon
+0423	Shiny Male Gastrodon
+0423	Female Gastrodon
+0423	Shiny Female Gastrodon
+0424	Male Ambipom
+0424	Shiny Male Ambipom
+0424	Female Ambipom
+0424	Shiny Female Ambipom
+0425	Male Drifloon
+0425	Shiny Male Drifloon
+0425	Female Drifloon
+0425	Shiny Female Drifloon
+0426	Male Drifblim
+0426	Shiny Male Drifblim
+0426	Female Drifblim
+0426	Shiny Female Drifblim
+0427	Male Buneary
+0427	Shiny Male Buneary
+0427	Female Buneary
+0427	Shiny Female Buneary
+0428	Male Lopunny
+0428	Shiny Male Lopunny
+0428	Female Lopunny
+0428	Shiny Female Lopunny
+0428	Male Mega Lopunny
+0428	Shiny Male Mega Lopunny
+0428	Female Mega Lopunny
+0428	Shiny Female Mega Lopunny
+0429	Male Mismagius
+0429	Shiny Male Mismagius
+0429	Female Mismagius
+0429	Shiny Female Mismagius
+0430	Male Honchkrow
+0430	Shiny Male Honchkrow
+0430	Female Honchkrow
+0430	Shiny Female Honchkrow
+0431	Male Glameow
+0431	Shiny Male Glameow
+0431	Female Glameow
+0431	Shiny Female Glameow
+0432	Male Purugly
+0432	Shiny Male Purugly
+0432	Female Purugly
+0432	Shiny Female Purugly
+0433	Male Chingling
+0433	Shiny Male Chingling
+0433	Female Chingling
+0433	Shiny Female Chingling
+0434	Male Stunky
+0434	Shiny Male Stunky
+0434	Female Stunky
+0434	Shiny Female Stunky
+0435	Male Skuntank
+0435	Shiny Male Skuntank
+0435	Female Skuntank
+0435	Shiny Female Skuntank
+0436	Bronzor
+0437	Bronzong
+0438	Male Bonsly
+0438	Shiny Male Bonsly
+0438	Female Bonsly
+0438	Shiny Female Bonsly
+0439	Male Mime Jr.
+0439	Shiny Male Mime Jr.
+0439	Female Mime Jr.
+0439	Shiny Female Mime Jr.
+0440	Female Happiny
+0440	Shiny Female Happiny
+0441	Male Chatot
+0441	Shiny Male Chatot
+0441	Female Chatot
+0441	Shiny Female Chatot
+0442	Male Spiritomb
+0442	Shiny Male Spiritomb
+0442	Female Spiritomb
+0442	Shiny Female Spiritomb
+0443	Male Gible
+0443	Shiny Male Gible
+0443	Female Gible
+0443	Shiny Female Gible
+0444	Male Gabite
+0444	Shiny Male Gabite
+0444	Female Gabite
+0444	Shiny Female Gabite
+0445	Male Garchomp
+0445	Shiny Male Garchomp
+0445	Female Garchomp
+0445	Shiny Female Garchomp
+0445	Male Mega Garchomp
+0445	Shiny Male Mega Garchomp
+0445	Female Mega Garchomp
+0445	Shiny Female Mega Garchomp
+0446	Male Munchlax
+0446	Shiny Male Munchlax
+0446	Female Munchlax
+0446	Shiny Female Munchlax
+0447	Male Riolu
+0447	Shiny Male Riolu
+0447	Female Riolu
+0447	Shiny Female Riolu
+0448	Male Lucario
+0448	Shiny Male Lucario
+0448	Female Lucario
+0448	Shiny Female Lucario
+0448	Male Mega Lucario
+0448	Shiny Male Mega Lucario
+0448	Female Mega Lucario
+0448	Shiny Female Mega Lucario
+0449	Male Hippopotas
+0449	Shiny Male Hippopotas
+0449	Female Hippopotas
+0449	Shiny Female Hippopotas
+0450	Male Hippowdon
+0450	Shiny Male Hippowdon
+0450	Female Hippowdon
+0450	Shiny Female Hippowdon
+0451	Male Skorupi
+0451	Shiny Male Skorupi
+0451	Female Skorupi
+0451	Shiny Female Skorupi
+0452	Male Drapion
+0452	Shiny Male Drapion
+0452	Female Drapion
+0452	Shiny Female Drapion
+0453	Male Croagunk
+0453	Shiny Male Croagunk
+0453	Female Croagunk
+0453	Shiny Female Croagunk
+0454	Male Toxicroak
+0454	Shiny Male Toxicroak
+0454	Female Toxicroak
+0454	Shiny Female Toxicroak
+0455	Male Carnivine
+0455	Shiny Male Carnivine
+0455	Female Carnivine
+0455	Shiny Female Carnivine
+0456	Male Finneon
+0456	Shiny Male Finneon
+0456	Female Finneon
+0456	Shiny Female Finneon
+0457	Male Lumineon
+0457	Shiny Male Lumineon
+0457	Female Lumineon
+0457	Shiny Female Lumineon
+0458	Male Mantyke
+0458	Shiny Male Mantyke
+0458	Female Mantyke
+0458	Shiny Female Mantyke
+0459	Male Snover
+0459	Shiny Male Snover
+0459	Female Snover
+0459	Shiny Female Snover
+0460	Male Abomasnow
+0460	Shiny Male Abomasnow
+0460	Female Abomasnow
+0460	Shiny Female Abomasnow
+0460	Male Mega Abomasnow
+0460	Shiny Male Mega Abomasnow
+0460	Female Mega Abomasnow
+0460	Shiny Female Mega Abomasnow
+0461	Male Weavile
+0461	Shiny Male Weavile
+0461	Female Weavile
+0461	Shiny Female Weavile
+0462	Magnezone
+0463	Male Lickilicky
+0463	Shiny Male Lickilicky
+0463	Female Lickilicky
+0463	Shiny Female Lickilicky
+0464	Male Rhyperior
+0464	Shiny Male Rhyperior
+0464	Female Rhyperior
+0464	Shiny Female Rhyperior
+0465	Male Tangrowth
+0465	Shiny Male Tangrowth
+0465	Female Tangrowth
+0465	Shiny Female Tangrowth
+0466	Male Electivire
+0466	Shiny Male Electivire
+0466	Female Electivire
+0466	Shiny Female Electivire
+0467	Male Magmortar
+0467	Shiny Male Magmortar
+0467	Female Magmortar
+0467	Shiny Female Magmortar
+0468	Male Togekiss
+0468	Shiny Male Togekiss
+0468	Female Togekiss
+0468	Shiny Female Togekiss
+0469	Male Yanmega
+0469	Shiny Male Yanmega
+0469	Female Yanmega
+0469	Shiny Female Yanmega
+0470	Male Leafeon
+0470	Shiny Male Leafeon
+0470	Female Leafeon
+0470	Shiny Female Leafeon
+0471	Male Glaceon
+0471	Shiny Male Glaceon
+0471	Female Glaceon
+0471	Shiny Female Glaceon
+0472	Male Gliscor
+0472	Shiny Male Gliscor
+0472	Female Gliscor
+0472	Shiny Female Gliscor
+0473	Male Mamoswine
+0473	Shiny Male Mamoswine
+0473	Female Mamoswine
+0473	Shiny Female Mamoswine
+0474	Porygon-Z
+0475	Male Gallade
+0475	Shiny Male Gallade
+0475	Male Mega Gallade
+0475	Shiny Male Mega Gallade
+0475	Female Mega Gallade
+0475	Shiny Female Mega Gallade
+0476	Male Probopass
+0476	Shiny Male Probopass
+0476	Female Probopass
+0476	Shiny Female Probopass
+0477	Male Dusknoir
+0477	Shiny Male Dusknoir
+0477	Female Dusknoir
+0477	Shiny Female Dusknoir
+0478	Female Froslass
+0478	Shiny Female Froslass
+0479	Rotom
+0479	Male Heat Rotom
+0479	Shiny Male Heat Rotom
+0479	Female Heat Rotom
+0479	Shiny Female Heat Rotom
+0479	Male Wash Rotom
+0479	Shiny Male Wash Rotom
+0479	Female Wash Rotom
+0479	Shiny Female Wash Rotom
+0479	Male Frost Rotom
+0479	Shiny Male Frost Rotom
+0479	Female Frost Rotom
+0479	Shiny Female Frost Rotom
+0479	Male Fan Rotom
+0479	Shiny Male Fan Rotom
+0479	Female Fan Rotom
+0479	Shiny Female Fan Rotom
+0479	Male Mow Rotom
+0479	Shiny Male Mow Rotom
+0479	Female Mow Rotom
+0479	Shiny Female Mow Rotom
+0480	Uxie
+0481	Mesprit
+0482	Azelf
+0483	Dialga
+0483	Male Origin Forme
+0483	Shiny Male Origin Forme
+0483	Female Origin Forme
+0483	Shiny Female Origin Forme
+0484	Palkia
+0484	Male Origin Forme
+0484	Shiny Male Origin Forme
+0484	Female Origin Forme
+0484	Shiny Female Origin Forme
+0485	Male Heatran
+0485	Shiny Male Heatran
+0485	Female Heatran
+0485	Shiny Female Heatran
+0486	Regigigas
+0487	Giratina
+0487	Male Altered Forme
+0487	Shiny Male Altered Forme
+0487	Female Altered Forme
+0487	Shiny Female Altered Forme
+0487	Male Origin Forme
+0487	Shiny Male Origin Forme
+0487	Female Origin Forme
+0487	Shiny Female Origin Forme
+0488	Female Cresselia
+0488	Shiny Female Cresselia
+0489	Phione
+0490	Manaphy
+0491	Darkrai
+0492	Shaymin
+0492	Male Land Forme
+0492	Shiny Male Land Forme
+0492	Female Land Forme
+0492	Shiny Female Land Forme
+0492	Male Sky Forme
+0492	Shiny Male Sky Forme
+0492	Female Sky Forme
+0492	Shiny Female Sky Forme
+0493	Arceus
+0494	Victini
+0495	Male Snivy
+0495	Shiny Male Snivy
+0495	Female Snivy
+0495	Shiny Female Snivy
+0496	Male Servine
+0496	Shiny Male Servine
+0496	Female Servine
+0496	Shiny Female Servine
+0497	Male Serperior
+0497	Shiny Male Serperior
+0497	Female Serperior
+0497	Shiny Female Serperior
+0498	Male Tepig
+0498	Shiny Male Tepig
+0498	Female Tepig
+0498	Shiny Female Tepig
+0499	Male Pignite
+0499	Shiny Male Pignite
+0499	Female Pignite
+0499	Shiny Female Pignite
+0500	Male Emboar
+0500	Shiny Male Emboar
+0500	Female Emboar
+0500	Shiny Female Emboar
+0501	Male Oshawott
+0501	Shiny Male Oshawott
+0501	Female Oshawott
+0501	Shiny Female Oshawott
+0502	Male Dewott
+0502	Shiny Male Dewott
+0502	Female Dewott
+0502	Shiny Female Dewott
+0503	Male Samurott
+0503	Shiny Male Samurott
+0503	Female Samurott
+0503	Shiny Female Samurott
+0503	Male Hisuian Samurott
+0503	Shiny Male Hisuian Samurott
+0503	Female Hisuian Samurott
+0503	Shiny Female Hisuian Samurott
+0504	Male Patrat
+0504	Shiny Male Patrat
+0504	Female Patrat
+0504	Shiny Female Patrat
+0505	Male Watchog
+0505	Shiny Male Watchog
+0505	Female Watchog
+0505	Shiny Female Watchog
+0506	Male Lillipup
+0506	Shiny Male Lillipup
+0506	Female Lillipup
+0506	Shiny Female Lillipup
+0507	Male Herdier
+0507	Shiny Male Herdier
+0507	Female Herdier
+0507	Shiny Female Herdier
+0508	Male Stoutland
+0508	Shiny Male Stoutland
+0508	Female Stoutland
+0508	Shiny Female Stoutland
+0509	Male Purrloin
+0509	Shiny Male Purrloin
+0509	Female Purrloin
+0509	Shiny Female Purrloin
+0510	Male Liepard
+0510	Shiny Male Liepard
+0510	Female Liepard
+0510	Shiny Female Liepard
+0511	Male Pansage
+0511	Shiny Male Pansage
+0511	Female Pansage
+0511	Shiny Female Pansage
+0512	Male Simisage
+0512	Shiny Male Simisage
+0512	Female Simisage
+0512	Shiny Female Simisage
+0513	Male Pansear
+0513	Shiny Male Pansear
+0513	Female Pansear
+0513	Shiny Female Pansear
+0514	Male Simisear
+0514	Shiny Male Simisear
+0514	Female Simisear
+0514	Shiny Female Simisear
+0515	Male Panpour
+0515	Shiny Male Panpour
+0515	Female Panpour
+0515	Shiny Female Panpour
+0516	Male Simipour
+0516	Shiny Male Simipour
+0516	Female Simipour
+0516	Shiny Female Simipour
+0517	Male Munna
+0517	Shiny Male Munna
+0517	Female Munna
+0517	Shiny Female Munna
+0518	Male Musharna
+0518	Shiny Male Musharna
+0518	Female Musharna
+0518	Shiny Female Musharna
+0519	Male Pidove
+0519	Shiny Male Pidove
+0519	Female Pidove
+0519	Shiny Female Pidove
+0520	Male Tranquill
+0520	Shiny Male Tranquill
+0520	Female Tranquill
+0520	Shiny Female Tranquill
+0521	Male Unfezant
+0521	Shiny Male Unfezant
+0521	Female Unfezant
+0521	Shiny Female Unfezant
+0522	Male Blitzle
+0522	Shiny Male Blitzle
+0522	Female Blitzle
+0522	Shiny Female Blitzle
+0523	Male Zebstrika
+0523	Shiny Male Zebstrika
+0523	Female Zebstrika
+0523	Shiny Female Zebstrika
+0524	Male Roggenrola
+0524	Shiny Male Roggenrola
+0524	Female Roggenrola
+0524	Shiny Female Roggenrola
+0525	Male Boldore
+0525	Shiny Male Boldore
+0525	Female Boldore
+0525	Shiny Female Boldore
+0526	Male Gigalith
+0526	Shiny Male Gigalith
+0526	Female Gigalith
+0526	Shiny Female Gigalith
+0527	Male Woobat
+0527	Shiny Male Woobat
+0527	Female Woobat
+0527	Shiny Female Woobat
+0528	Male Swoobat
+0528	Shiny Male Swoobat
+0528	Female Swoobat
+0528	Shiny Female Swoobat
+0529	Male Drilbur
+0529	Shiny Male Drilbur
+0529	Female Drilbur
+0529	Shiny Female Drilbur
+0530	Male Excadrill
+0530	Shiny Male Excadrill
+0530	Female Excadrill
+0530	Shiny Female Excadrill
+0531	Male Audino
+0531	Shiny Male Audino
+0531	Female Audino
+0531	Shiny Female Audino
+0531	Male Mega Audino
+0531	Shiny Male Mega Audino
+0531	Female Mega Audino
+0531	Shiny Female Mega Audino
+0532	Male Timburr
+0532	Shiny Male Timburr
+0532	Female Timburr
+0532	Shiny Female Timburr
+0533	Male Gurdurr
+0533	Shiny Male Gurdurr
+0533	Female Gurdurr
+0533	Shiny Female Gurdurr
+0534	Male Conkeldurr
+0534	Shiny Male Conkeldurr
+0534	Female Conkeldurr
+0534	Shiny Female Conkeldurr
+0535	Male Tympole
+0535	Shiny Male Tympole
+0535	Female Tympole
+0535	Shiny Female Tympole
+0536	Male Palpitoad
+0536	Shiny Male Palpitoad
+0536	Female Palpitoad
+0536	Shiny Female Palpitoad
+0537	Male Seismitoad
+0537	Shiny Male Seismitoad
+0537	Female Seismitoad
+0537	Shiny Female Seismitoad
+0538	Male Throh
+0538	Shiny Male Throh
+0539	Male Sawk
+0539	Shiny Male Sawk
+0540	Male Sewaddle
+0540	Shiny Male Sewaddle
+0540	Female Sewaddle
+0540	Shiny Female Sewaddle
+0541	Male Swadloon
+0541	Shiny Male Swadloon
+0541	Female Swadloon
+0541	Shiny Female Swadloon
+0542	Male Leavanny
+0542	Shiny Male Leavanny
+0542	Female Leavanny
+0542	Shiny Female Leavanny
+0543	Male Venipede
+0543	Shiny Male Venipede
+0543	Female Venipede
+0543	Shiny Female Venipede
+0544	Male Whirlipede
+0544	Shiny Male Whirlipede
+0544	Female Whirlipede
+0544	Shiny Female Whirlipede
+0545	Male Scolipede
+0545	Shiny Male Scolipede
+0545	Female Scolipede
+0545	Shiny Female Scolipede
+0546	Male Cottonee
+0546	Shiny Male Cottonee
+0546	Female Cottonee
+0546	Shiny Female Cottonee
+0547	Male Whimsicott
+0547	Shiny Male Whimsicott
+0547	Female Whimsicott
+0547	Shiny Female Whimsicott
+0548	Female Petilil
+0548	Shiny Female Petilil
+0549	Female Lilligant
+0549	Shiny Female Lilligant
+0549	Male Hisuian Lilligant
+0549	Shiny Male Hisuian Lilligant
+0549	Female Hisuian Lilligant
+0549	Shiny Female Hisuian Lilligant
+0550	Male Basculin
+0550	Shiny Male Basculin
+0550	Female Basculin
+0550	Shiny Female Basculin
+0550	Male Red-Striped Form
+0550	Shiny Male Red-Striped Form
+0550	Female Red-Striped Form
+0550	Shiny Female Red-Striped Form
+0550	Male Blue-Striped Form
+0550	Shiny Male Blue-Striped Form
+0550	Female Blue-Striped Form
+0550	Shiny Female Blue-Striped Form
+0550	Male White-Striped Form
+0550	Shiny Male White-Striped Form
+0550	Female White-Striped Form
+0550	Shiny Female White-Striped Form
+0551	Male Sandile
+0551	Shiny Male Sandile
+0551	Female Sandile
+0551	Shiny Female Sandile
+0552	Male Krokorok
+0552	Shiny Male Krokorok
+0552	Female Krokorok
+0552	Shiny Female Krokorok
+0553	Male Krookodile
+0553	Shiny Male Krookodile
+0553	Female Krookodile
+0553	Shiny Female Krookodile
+0554	Male Darumaka
+0554	Shiny Male Darumaka
+0554	Female Darumaka
+0554	Shiny Female Darumaka
+0554	Male Galarian Darumaka
+0554	Shiny Male Galarian Darumaka
+0554	Female Galarian Darumaka
+0554	Shiny Female Galarian Darumaka
+0555	Male Darmanitan
+0555	Shiny Male Darmanitan
+0555	Female Darmanitan
+0555	Shiny Female Darmanitan
+0555	Male Standard Mode
+0555	Shiny Male Standard Mode
+0555	Female Standard Mode
+0555	Shiny Female Standard Mode
+0555	Male Zen Mode
+0555	Shiny Male Zen Mode
+0555	Female Zen Mode
+0555	Shiny Female Zen Mode
+0555	Male Galarian Standard Mode
+0555	Shiny Male Galarian Standard Mode
+0555	Female Galarian Standard Mode
+0555	Shiny Female Galarian Standard Mode
+0555	Male Galarian Zen Mode
+0555	Shiny Male Galarian Zen Mode
+0555	Female Galarian Zen Mode
+0555	Shiny Female Galarian Zen Mode
+0556	Male Maractus
+0556	Shiny Male Maractus
+0556	Female Maractus
+0556	Shiny Female Maractus
+0557	Male Dwebble
+0557	Shiny Male Dwebble
+0557	Female Dwebble
+0557	Shiny Female Dwebble
+0558	Male Crustle
+0558	Shiny Male Crustle
+0558	Female Crustle
+0558	Shiny Female Crustle
+0559	Male Scraggy
+0559	Shiny Male Scraggy
+0559	Female Scraggy
+0559	Shiny Female Scraggy
+0560	Male Scrafty
+0560	Shiny Male Scrafty
+0560	Female Scrafty
+0560	Shiny Female Scrafty
+0561	Male Sigilyph
+0561	Shiny Male Sigilyph
+0561	Female Sigilyph
+0561	Shiny Female Sigilyph
+0562	Male Yamask
+0562	Shiny Male Yamask
+0562	Female Yamask
+0562	Shiny Female Yamask
+0562	Male Galarian Yamask
+0562	Shiny Male Galarian Yamask
+0562	Female Galarian Yamask
+0562	Shiny Female Galarian Yamask
+0563	Male Cofagrigus
+0563	Shiny Male Cofagrigus
+0563	Female Cofagrigus
+0563	Shiny Female Cofagrigus
+0564	Male Tirtouga
+0564	Shiny Male Tirtouga
+0564	Female Tirtouga
+0564	Shiny Female Tirtouga
+0565	Male Carracosta
+0565	Shiny Male Carracosta
+0565	Female Carracosta
+0565	Shiny Female Carracosta
+0566	Male Archen
+0566	Shiny Male Archen
+0566	Female Archen
+0566	Shiny Female Archen
+0567	Male Archeops
+0567	Shiny Male Archeops
+0567	Female Archeops
+0567	Shiny Female Archeops
+0568	Male Trubbish
+0568	Shiny Male Trubbish
+0568	Female Trubbish
+0568	Shiny Female Trubbish
+0569	Male Garbodor
+0569	Shiny Male Garbodor
+0569	Female Garbodor
+0569	Shiny Female Garbodor
+0570	Male Zorua
+0570	Shiny Male Zorua
+0570	Female Zorua
+0570	Shiny Female Zorua
+0570	Male Hisuian Zorua
+0570	Shiny Male Hisuian Zorua
+0570	Female Hisuian Zorua
+0570	Shiny Female Hisuian Zorua
+0571	Male Zoroark
+0571	Shiny Male Zoroark
+0571	Female Zoroark
+0571	Shiny Female Zoroark
+0571	Male Hisuian Zoroark
+0571	Shiny Male Hisuian Zoroark
+0571	Female Hisuian Zoroark
+0571	Shiny Female Hisuian Zoroark
+0572	Male Minccino
+0572	Shiny Male Minccino
+0572	Female Minccino
+0572	Shiny Female Minccino
+0573	Male Cinccino
+0573	Shiny Male Cinccino
+0573	Female Cinccino
+0573	Shiny Female Cinccino
+0574	Male Gothita
+0574	Shiny Male Gothita
+0574	Female Gothita
+0574	Shiny Female Gothita
+0575	Male Gothorita
+0575	Shiny Male Gothorita
+0575	Female Gothorita
+0575	Shiny Female Gothorita
+0576	Male Gothitelle
+0576	Shiny Male Gothitelle
+0576	Female Gothitelle
+0576	Shiny Female Gothitelle
+0577	Male Solosis
+0577	Shiny Male Solosis
+0577	Female Solosis
+0577	Shiny Female Solosis
+0578	Male Duosion
+0578	Shiny Male Duosion
+0578	Female Duosion
+0578	Shiny Female Duosion
+0579	Male Reuniclus
+0579	Shiny Male Reuniclus
+0579	Female Reuniclus
+0579	Shiny Female Reuniclus
+0580	Male Ducklett
+0580	Shiny Male Ducklett
+0580	Female Ducklett
+0580	Shiny Female Ducklett
+0581	Male Swanna
+0581	Shiny Male Swanna
+0581	Female Swanna
+0581	Shiny Female Swanna
+0582	Male Vanillite
+0582	Shiny Male Vanillite
+0582	Female Vanillite
+0582	Shiny Female Vanillite
+0583	Male Vanillish
+0583	Shiny Male Vanillish
+0583	Female Vanillish
+0583	Shiny Female Vanillish
+0584	Male Vanilluxe
+0584	Shiny Male Vanilluxe
+0584	Female Vanilluxe
+0584	Shiny Female Vanilluxe
+0585	Male Deerling
+0585	Shiny Male Deerling
+0585	Female Deerling
+0585	Shiny Female Deerling
+0586	Male Sawsbuck
+0586	Shiny Male Sawsbuck
+0586	Female Sawsbuck
+0586	Shiny Female Sawsbuck
+0587	Male Emolga
+0587	Shiny Male Emolga
+0587	Female Emolga
+0587	Shiny Female Emolga
+0588	Male Karrablast
+0588	Shiny Male Karrablast
+0588	Female Karrablast
+0588	Shiny Female Karrablast
+0589	Male Escavalier
+0589	Shiny Male Escavalier
+0589	Female Escavalier
+0589	Shiny Female Escavalier
+0590	Male Foongus
+0590	Shiny Male Foongus
+0590	Female Foongus
+0590	Shiny Female Foongus
+0591	Male Amoonguss
+0591	Shiny Male Amoonguss
+0591	Female Amoonguss
+0591	Shiny Female Amoonguss
+0592	Male Frillish
+0592	Shiny Male Frillish
+0592	Female Frillish
+0592	Shiny Female Frillish
+0593	Male Jellicent
+0593	Shiny Male Jellicent
+0593	Female Jellicent
+0593	Shiny Female Jellicent
+0594	Male Alomomola
+0594	Shiny Male Alomomola
+0594	Female Alomomola
+0594	Shiny Female Alomomola
+0595	Male Joltik
+0595	Shiny Male Joltik
+0595	Female Joltik
+0595	Shiny Female Joltik
+0596	Male Galvantula
+0596	Shiny Male Galvantula
+0596	Female Galvantula
+0596	Shiny Female Galvantula
+0597	Male Ferroseed
+0597	Shiny Male Ferroseed
+0597	Female Ferroseed
+0597	Shiny Female Ferroseed
+0598	Male Ferrothorn
+0598	Shiny Male Ferrothorn
+0598	Female Ferrothorn
+0598	Shiny Female Ferrothorn
+0599	Klink
+0600	Klang
+0601	Male Klinklang
+0601	Shiny Male Klinklang
+0601	Female Klinklang
+0601	Shiny Female Klinklang
+0602	Male Tynamo
+0602	Shiny Male Tynamo
+0602	Female Tynamo
+0602	Shiny Female Tynamo
+0603	Male Eelektrik
+0603	Shiny Male Eelektrik
+0603	Female Eelektrik
+0603	Shiny Female Eelektrik
+0604	Male Eelektross
+0604	Shiny Male Eelektross
+0604	Female Eelektross
+0604	Shiny Female Eelektross
+0605	Male Elgyem
+0605	Shiny Male Elgyem
+0605	Female Elgyem
+0605	Shiny Female Elgyem
+0606	Male Beheeyem
+0606	Shiny Male Beheeyem
+0606	Female Beheeyem
+0606	Shiny Female Beheeyem
+0607	Male Litwick
+0607	Shiny Male Litwick
+0607	Female Litwick
+0607	Shiny Female Litwick
+0608	Male Lampent
+0608	Shiny Male Lampent
+0608	Female Lampent
+0608	Shiny Female Lampent
+0609	Male Chandelure
+0609	Shiny Male Chandelure
+0609	Female Chandelure
+0609	Shiny Female Chandelure
+0610	Male Axew
+0610	Shiny Male Axew
+0610	Female Axew
+0610	Shiny Female Axew
+0611	Male Fraxure
+0611	Shiny Male Fraxure
+0611	Female Fraxure
+0611	Shiny Female Fraxure
+0612	Male Haxorus
+0612	Shiny Male Haxorus
+0612	Female Haxorus
+0612	Shiny Female Haxorus
+0613	Male Cubchoo
+0613	Shiny Male Cubchoo
+0613	Female Cubchoo
+0613	Shiny Female Cubchoo
+0614	Male Beartic
+0614	Shiny Male Beartic
+0614	Female Beartic
+0614	Shiny Female Beartic
+0615	Cryogonal
+0616	Male Shelmet
+0616	Shiny Male Shelmet
+0616	Female Shelmet
+0616	Shiny Female Shelmet
+0617	Male Accelgor
+0617	Shiny Male Accelgor
+0617	Female Accelgor
+0617	Shiny Female Accelgor
+0618	Male Stunfisk
+0618	Shiny Male Stunfisk
+0618	Female Stunfisk
+0618	Shiny Female Stunfisk
+0618	Male Galarian Stunfisk
+0618	Shiny Male Galarian Stunfisk
+0618	Female Galarian Stunfisk
+0618	Shiny Female Galarian Stunfisk
+0619	Male Mienfoo
+0619	Shiny Male Mienfoo
+0619	Female Mienfoo
+0619	Shiny Female Mienfoo
+0620	Male Mienshao
+0620	Shiny Male Mienshao
+0620	Female Mienshao
+0620	Shiny Female Mienshao
+0621	Male Druddigon
+0621	Shiny Male Druddigon
+0621	Female Druddigon
+0621	Shiny Female Druddigon
+0622	Golett
+0623	Golurk
+0624	Male Pawniard
+0624	Shiny Male Pawniard
+0624	Female Pawniard
+0624	Shiny Female Pawniard
+0625	Male Bisharp
+0625	Shiny Male Bisharp
+0625	Female Bisharp
+0625	Shiny Female Bisharp
+0626	Male Bouffalant
+0626	Shiny Male Bouffalant
+0626	Female Bouffalant
+0626	Shiny Female Bouffalant
+0627	Male Rufflet
+0627	Shiny Male Rufflet
+0628	Male Braviary
+0628	Shiny Male Braviary
+0628	Male Hisuian Braviary
+0628	Shiny Male Hisuian Braviary
+0628	Female Hisuian Braviary
+0628	Shiny Female Hisuian Braviary
+0629	Male Vullaby
+0629	Shiny Male Vullaby
+0629	Female Vullaby
+0629	Shiny Female Vullaby
+0630	Male Mandibuzz
+0630	Shiny Male Mandibuzz
+0630	Female Mandibuzz
+0630	Shiny Female Mandibuzz
+0631	Male Heatmor
+0631	Shiny Male Heatmor
+0631	Female Heatmor
+0631	Shiny Female Heatmor
+0632	Male Durant
+0632	Shiny Male Durant
+0632	Female Durant
+0632	Shiny Female Durant
+0633	Male Deino
+0633	Shiny Male Deino
+0633	Female Deino
+0633	Shiny Female Deino
+0634	Male Zweilous
+0634	Shiny Male Zweilous
+0634	Female Zweilous
+0634	Shiny Female Zweilous
+0635	Male Hydreigon
+0635	Shiny Male Hydreigon
+0635	Female Hydreigon
+0635	Shiny Female Hydreigon
+0636	Male Larvesta
+0636	Shiny Male Larvesta
+0636	Female Larvesta
+0636	Shiny Female Larvesta
+0637	Male Volcarona
+0637	Shiny Male Volcarona
+0637	Female Volcarona
+0637	Shiny Female Volcarona
+0638	Cobalion
+0639	Terrakion
+0640	Virizion
+0641	Male Tornadus
+0641	Shiny Male Tornadus
+0641	Male Incarnate Forme
+0641	Shiny Male Incarnate Forme
+0641	Female Incarnate Forme
+0641	Shiny Female Incarnate Forme
+0641	Male Therian Forme
+0641	Shiny Male Therian Forme
+0641	Female Therian Forme
+0641	Shiny Female Therian Forme
+0642	Male Thundurus
+0642	Shiny Male Thundurus
+0642	Male Incarnate Forme
+0642	Shiny Male Incarnate Forme
+0642	Female Incarnate Forme
+0642	Shiny Female Incarnate Forme
+0642	Male Therian Forme
+0642	Shiny Male Therian Forme
+0642	Female Therian Forme
+0642	Shiny Female Therian Forme
+0643	Reshiram
+0644	Zekrom
+0645	Male Landorus
+0645	Shiny Male Landorus
+0645	Male Incarnate Forme
+0645	Shiny Male Incarnate Forme
+0645	Female Incarnate Forme
+0645	Shiny Female Incarnate Forme
+0645	Male Therian Forme
+0645	Shiny Male Therian Forme
+0645	Female Therian Forme
+0645	Shiny Female Therian Forme
+0646	Kyurem
+0646	Male White Kyurem
+0646	Shiny Male White Kyurem
+0646	Female White Kyurem
+0646	Shiny Female White Kyurem
+0646	Male Black Kyurem
+0646	Shiny Male Black Kyurem
+0646	Female Black Kyurem
+0646	Shiny Female Black Kyurem
+0647	Keldeo
+0647	Male Ordinary Form
+0647	Shiny Male Ordinary Form
+0647	Female Ordinary Form
+0647	Shiny Female Ordinary Form
+0647	Male Resolute Form
+0647	Shiny Male Resolute Form
+0647	Female Resolute Form
+0647	Shiny Female Resolute Form
+0648	Meloetta
+0648	Male Aria Forme
+0648	Shiny Male Aria Forme
+0648	Female Aria Forme
+0648	Shiny Female Aria Forme
+0648	Male Pirouette Forme
+0648	Shiny Male Pirouette Forme
+0648	Female Pirouette Forme
+0648	Shiny Female Pirouette Forme
+0649	Genesect
+0650	Male Chespin
+0650	Shiny Male Chespin
+0650	Female Chespin
+0650	Shiny Female Chespin
+0651	Male Quilladin
+0651	Shiny Male Quilladin
+0651	Female Quilladin
+0651	Shiny Female Quilladin
+0652	Male Chesnaught
+0652	Shiny Male Chesnaught
+0652	Female Chesnaught
+0652	Shiny Female Chesnaught
+0653	Male Fennekin
+0653	Shiny Male Fennekin
+0653	Female Fennekin
+0653	Shiny Female Fennekin
+0654	Male Braixen
+0654	Shiny Male Braixen
+0654	Female Braixen
+0654	Shiny Female Braixen
+0655	Male Delphox
+0655	Shiny Male Delphox
+0655	Female Delphox
+0655	Shiny Female Delphox
+0656	Male Froakie
+0656	Shiny Male Froakie
+0656	Female Froakie
+0656	Shiny Female Froakie
+0657	Male Frogadier
+0657	Shiny Male Frogadier
+0657	Female Frogadier
+0657	Shiny Female Frogadier
+0658	Male Greninja
+0658	Shiny Male Greninja
+0658	Female Greninja
+0658	Shiny Female Greninja
+0658	Male Ash-Greninja
+0658	Shiny Male Ash-Greninja
+0658	Female Ash-Greninja
+0658	Shiny Female Ash-Greninja
+0659	Male Bunnelby
+0659	Shiny Male Bunnelby
+0659	Female Bunnelby
+0659	Shiny Female Bunnelby
+0660	Male Diggersby
+0660	Shiny Male Diggersby
+0660	Female Diggersby
+0660	Shiny Female Diggersby
+0661	Male Fletchling
+0661	Shiny Male Fletchling
+0661	Female Fletchling
+0661	Shiny Female Fletchling
+0662	Male Fletchinder
+0662	Shiny Male Fletchinder
+0662	Female Fletchinder
+0662	Shiny Female Fletchinder
+0663	Male Talonflame
+0663	Shiny Male Talonflame
+0663	Female Talonflame
+0663	Shiny Female Talonflame
+0664	Male Scatterbug
+0664	Shiny Male Scatterbug
+0664	Female Scatterbug
+0664	Shiny Female Scatterbug
+0665	Male Spewpa
+0665	Shiny Male Spewpa
+0665	Female Spewpa
+0665	Shiny Female Spewpa
+0666	Male Vivillon
+0666	Shiny Male Vivillon
+0666	Female Vivillon
+0666	Shiny Female Vivillon
+0667	Male Litleo
+0667	Shiny Male Litleo
+0667	Female Litleo
+0667	Shiny Female Litleo
+0668	Male Pyroar
+0668	Shiny Male Pyroar
+0668	Female Pyroar
+0668	Shiny Female Pyroar
+0669	Female Flabébé
+0669	Shiny Female Flabébé
+0670	Female Floette
+0670	Shiny Female Floette
+0671	Female Florges
+0671	Shiny Female Florges
+0672	Male Skiddo
+0672	Shiny Male Skiddo
+0672	Female Skiddo
+0672	Shiny Female Skiddo
+0673	Male Gogoat
+0673	Shiny Male Gogoat
+0673	Female Gogoat
+0673	Shiny Female Gogoat
+0674	Male Pancham
+0674	Shiny Male Pancham
+0674	Female Pancham
+0674	Shiny Female Pancham
+0675	Male Pangoro
+0675	Shiny Male Pangoro
+0675	Female Pangoro
+0675	Shiny Female Pangoro
+0676	Male Furfrou
+0676	Shiny Male Furfrou
+0676	Female Furfrou
+0676	Shiny Female Furfrou
+0677	Male Espurr
+0677	Shiny Male Espurr
+0677	Female Espurr
+0677	Shiny Female Espurr
+0678	Male Meowstic
+0678	Shiny Male Meowstic
+0678	Female Meowstic
+0678	Shiny Female Meowstic
+0678	Male Male
+0678	Shiny Male Male
+0678	Female Male
+0678	Shiny Female Male
+0678	Male Female
+0678	Shiny Male Female
+0678	Female Female
+0678	Shiny Female Female
+0679	Male Honedge
+0679	Shiny Male Honedge
+0679	Female Honedge
+0679	Shiny Female Honedge
+0680	Male Doublade
+0680	Shiny Male Doublade
+0680	Female Doublade
+0680	Shiny Female Doublade
+0681	Male Aegislash
+0681	Shiny Male Aegislash
+0681	Female Aegislash
+0681	Shiny Female Aegislash
+0681	Male Shield Forme
+0681	Shiny Male Shield Forme
+0681	Female Shield Forme
+0681	Shiny Female Shield Forme
+0681	Male Blade Forme
+0681	Shiny Male Blade Forme
+0681	Female Blade Forme
+0681	Shiny Female Blade Forme
+0682	Male Spritzee
+0682	Shiny Male Spritzee
+0682	Female Spritzee
+0682	Shiny Female Spritzee
+0683	Male Aromatisse
+0683	Shiny Male Aromatisse
+0683	Female Aromatisse
+0683	Shiny Female Aromatisse
+0684	Male Swirlix
+0684	Shiny Male Swirlix
+0684	Female Swirlix
+0684	Shiny Female Swirlix
+0685	Male Slurpuff
+0685	Shiny Male Slurpuff
+0685	Female Slurpuff
+0685	Shiny Female Slurpuff
+0686	Male Inkay
+0686	Shiny Male Inkay
+0686	Female Inkay
+0686	Shiny Female Inkay
+0687	Male Malamar
+0687	Shiny Male Malamar
+0687	Female Malamar
+0687	Shiny Female Malamar
+0687	Male Mega Malamar
+0687	Shiny Male Mega Malamar
+0687	Female Mega Malamar
+0687	Shiny Female Mega Malamar
+0688	Male Binacle
+0688	Shiny Male Binacle
+0688	Female Binacle
+0688	Shiny Female Binacle
+0689	Male Barbaracle
+0689	Shiny Male Barbaracle
+0689	Female Barbaracle
+0689	Shiny Female Barbaracle
+0690	Male Skrelp
+0690	Shiny Male Skrelp
+0690	Female Skrelp
+0690	Shiny Female Skrelp
+0691	Male Dragalge
+0691	Shiny Male Dragalge
+0691	Female Dragalge
+0691	Shiny Female Dragalge
+0692	Male Clauncher
+0692	Shiny Male Clauncher
+0692	Female Clauncher
+0692	Shiny Female Clauncher
+0693	Male Clawitzer
+0693	Shiny Male Clawitzer
+0693	Female Clawitzer
+0693	Shiny Female Clawitzer
+0694	Male Helioptile
+0694	Shiny Male Helioptile
+0694	Female Helioptile
+0694	Shiny Female Helioptile
+0695	Male Heliolisk
+0695	Shiny Male Heliolisk
+0695	Female Heliolisk
+0695	Shiny Female Heliolisk
+0696	Male Tyrunt
+0696	Shiny Male Tyrunt
+0696	Female Tyrunt
+0696	Shiny Female Tyrunt
+0697	Male Tyrantrum
+0697	Shiny Male Tyrantrum
+0697	Female Tyrantrum
+0697	Shiny Female Tyrantrum
+0698	Male Amaura
+0698	Shiny Male Amaura
+0698	Female Amaura
+0698	Shiny Female Amaura
+0699	Male Aurorus
+0699	Shiny Male Aurorus
+0699	Female Aurorus
+0699	Shiny Female Aurorus
+0700	Male Sylveon
+0700	Shiny Male Sylveon
+0700	Female Sylveon
+0700	Shiny Female Sylveon
+0701	Male Hawlucha
+0701	Shiny Male Hawlucha
+0701	Female Hawlucha
+0701	Shiny Female Hawlucha
+0701	Male Mega Hawlucha
+0701	Shiny Male Mega Hawlucha
+0701	Female Mega Hawlucha
+0701	Shiny Female Mega Hawlucha
+0702	Male Dedenne
+0702	Shiny Male Dedenne
+0702	Female Dedenne
+0702	Shiny Female Dedenne
+0703	Carbink
+0704	Male Goomy
+0704	Shiny Male Goomy
+0704	Female Goomy
+0704	Shiny Female Goomy
+0705	Male Sliggoo
+0705	Shiny Male Sliggoo
+0705	Female Sliggoo
+0705	Shiny Female Sliggoo
+0705	Male Hisuian Sliggoo
+0705	Shiny Male Hisuian Sliggoo
+0705	Female Hisuian Sliggoo
+0705	Shiny Female Hisuian Sliggoo
+0706	Male Goodra
+0706	Shiny Male Goodra
+0706	Female Goodra
+0706	Shiny Female Goodra
+0706	Male Hisuian Goodra
+0706	Shiny Male Hisuian Goodra
+0706	Female Hisuian Goodra
+0706	Shiny Female Hisuian Goodra
+0707	Male Klefki
+0707	Shiny Male Klefki
+0707	Female Klefki
+0707	Shiny Female Klefki
+0708	Male Phantump
+0708	Shiny Male Phantump
+0708	Female Phantump
+0708	Shiny Female Phantump
+0709	Male Trevenant
+0709	Shiny Male Trevenant
+0709	Female Trevenant
+0709	Shiny Female Trevenant
+0710	Male Pumpkaboo
+0710	Shiny Male Pumpkaboo
+0710	Female Pumpkaboo
+0710	Shiny Female Pumpkaboo
+0710	Male Average Size
+0710	Shiny Male Average Size
+0710	Female Average Size
+0710	Shiny Female Average Size
+0710	Male Small Size
+0710	Shiny Male Small Size
+0710	Female Small Size
+0710	Shiny Female Small Size
+0710	Male Large Size
+0710	Shiny Male Large Size
+0710	Female Large Size
+0710	Shiny Female Large Size
+0710	Male Super Size
+0710	Shiny Male Super Size
+0710	Female Super Size
+0710	Shiny Female Super Size
+0711	Male Gourgeist
+0711	Shiny Male Gourgeist
+0711	Female Gourgeist
+0711	Shiny Female Gourgeist
+0711	Male Average Size
+0711	Shiny Male Average Size
+0711	Female Average Size
+0711	Shiny Female Average Size
+0711	Male Small Size
+0711	Shiny Male Small Size
+0711	Female Small Size
+0711	Shiny Female Small Size
+0711	Male Large Size
+0711	Shiny Male Large Size
+0711	Female Large Size
+0711	Shiny Female Large Size
+0711	Male Super Size
+0711	Shiny Male Super Size
+0711	Female Super Size
+0711	Shiny Female Super Size
+0712	Male Bergmite
+0712	Shiny Male Bergmite
+0712	Female Bergmite
+0712	Shiny Female Bergmite
+0713	Male Avalugg
+0713	Shiny Male Avalugg
+0713	Female Avalugg
+0713	Shiny Female Avalugg
+0713	Male Hisuian Avalugg
+0713	Shiny Male Hisuian Avalugg
+0713	Female Hisuian Avalugg
+0713	Shiny Female Hisuian Avalugg
+0714	Male Noibat
+0714	Shiny Male Noibat
+0714	Female Noibat
+0714	Shiny Female Noibat
+0715	Male Noivern
+0715	Shiny Male Noivern
+0715	Female Noivern
+0715	Shiny Female Noivern
+0716	Xerneas
+0717	Yveltal
+0718	Zygarde
+0718	Male Zygarde 50% Forme
+0718	Shiny Male Zygarde 50% Forme
+0718	Female Zygarde 50% Forme
+0718	Shiny Female Zygarde 50% Forme
+0718	Male Zygarde 10% Forme
+0718	Shiny Male Zygarde 10% Forme
+0718	Female Zygarde 10% Forme
+0718	Shiny Female Zygarde 10% Forme
+0718	Male Zygarde Complete Forme
+0718	Shiny Male Zygarde Complete Forme
+0718	Female Zygarde Complete Forme
+0718	Shiny Female Zygarde Complete Forme
+0719	Diancie
+0719	Male Mega Diancie
+0719	Shiny Male Mega Diancie
+0719	Female Mega Diancie
+0719	Shiny Female Mega Diancie
+0720	Hoopa
+0720	Male Hoopa Confined
+0720	Shiny Male Hoopa Confined
+0720	Female Hoopa Confined
+0720	Shiny Female Hoopa Confined
+0720	Hoopa Unbound
+0721	Volcanion
+0722	Male Rowlet
+0722	Shiny Male Rowlet
+0722	Female Rowlet
+0722	Shiny Female Rowlet
+0723	Male Dartrix
+0723	Shiny Male Dartrix
+0723	Female Dartrix
+0723	Shiny Female Dartrix
+0724	Male Decidueye
+0724	Shiny Male Decidueye
+0724	Female Decidueye
+0724	Shiny Female Decidueye
+0724	Male Hisuian Decidueye
+0724	Shiny Male Hisuian Decidueye
+0724	Female Hisuian Decidueye
+0724	Shiny Female Hisuian Decidueye
+0725	Male Litten
+0725	Shiny Male Litten
+0725	Female Litten
+0725	Shiny Female Litten
+0726	Male Torracat
+0726	Shiny Male Torracat
+0726	Female Torracat
+0726	Shiny Female Torracat
+0727	Male Incineroar
+0727	Shiny Male Incineroar
+0727	Female Incineroar
+0727	Shiny Female Incineroar
+0728	Male Popplio
+0728	Shiny Male Popplio
+0728	Female Popplio
+0728	Shiny Female Popplio
+0729	Male Brionne
+0729	Shiny Male Brionne
+0729	Female Brionne
+0729	Shiny Female Brionne
+0730	Male Primarina
+0730	Shiny Male Primarina
+0730	Female Primarina
+0730	Shiny Female Primarina
+0731	Male Pikipek
+0731	Shiny Male Pikipek
+0731	Female Pikipek
+0731	Shiny Female Pikipek
+0732	Male Trumbeak
+0732	Shiny Male Trumbeak
+0732	Female Trumbeak
+0732	Shiny Female Trumbeak
+0733	Male Toucannon
+0733	Shiny Male Toucannon
+0733	Female Toucannon
+0733	Shiny Female Toucannon
+0734	Male Yungoos
+0734	Shiny Male Yungoos
+0734	Female Yungoos
+0734	Shiny Female Yungoos
+0735	Male Gumshoos
+0735	Shiny Male Gumshoos
+0735	Female Gumshoos
+0735	Shiny Female Gumshoos
+0736	Male Grubbin
+0736	Shiny Male Grubbin
+0736	Female Grubbin
+0736	Shiny Female Grubbin
+0737	Male Charjabug
+0737	Shiny Male Charjabug
+0737	Female Charjabug
+0737	Shiny Female Charjabug
+0738	Male Vikavolt
+0738	Shiny Male Vikavolt
+0738	Female Vikavolt
+0738	Shiny Female Vikavolt
+0739	Male Crabrawler
+0739	Shiny Male Crabrawler
+0739	Female Crabrawler
+0739	Shiny Female Crabrawler
+0740	Male Crabominable
+0740	Shiny Male Crabominable
+0740	Female Crabominable
+0740	Shiny Female Crabominable
+0741	Male Oricorio
+0741	Shiny Male Oricorio
+0741	Female Oricorio
+0741	Shiny Female Oricorio
+0741	Male Baile Style
+0741	Shiny Male Baile Style
+0741	Female Baile Style
+0741	Shiny Female Baile Style
+0741	Male Pom-Pom Style
+0741	Shiny Male Pom-Pom Style
+0741	Female Pom-Pom Style
+0741	Shiny Female Pom-Pom Style
+0741	Male Pa'u Style
+0741	Shiny Male Pa'u Style
+0741	Female Pa'u Style
+0741	Shiny Female Pa'u Style
+0741	Male Sensu Style
+0741	Shiny Male Sensu Style
+0741	Female Sensu Style
+0741	Shiny Female Sensu Style
+0742	Male Cutiefly
+0742	Shiny Male Cutiefly
+0742	Female Cutiefly
+0742	Shiny Female Cutiefly
+0743	Male Ribombee
+0743	Shiny Male Ribombee
+0743	Female Ribombee
+0743	Shiny Female Ribombee
+0744	Male Rockruff
+0744	Shiny Male Rockruff
+0744	Female Rockruff
+0744	Shiny Female Rockruff
+0744	Male Own Tempo Rockruff
+0744	Shiny Male Own Tempo Rockruff
+0744	Female Own Tempo Rockruff
+0744	Shiny Female Own Tempo Rockruff
+0745	Male Lycanroc
+0745	Shiny Male Lycanroc
+0745	Female Lycanroc
+0745	Shiny Female Lycanroc
+0745	Male Midday Form
+0745	Shiny Male Midday Form
+0745	Female Midday Form
+0745	Shiny Female Midday Form
+0745	Male Midnight Form
+0745	Shiny Male Midnight Form
+0745	Female Midnight Form
+0745	Shiny Female Midnight Form
+0745	Male Dusk Form
+0745	Shiny Male Dusk Form
+0745	Female Dusk Form
+0745	Shiny Female Dusk Form
+0746	Male Wishiwashi
+0746	Shiny Male Wishiwashi
+0746	Female Wishiwashi
+0746	Shiny Female Wishiwashi
+0746	Male Solo Form
+0746	Shiny Male Solo Form
+0746	Female Solo Form
+0746	Shiny Female Solo Form
+0746	Male School Form
+0746	Shiny Male School Form
+0746	Female School Form
+0746	Shiny Female School Form
+0747	Male Mareanie
+0747	Shiny Male Mareanie
+0747	Female Mareanie
+0747	Shiny Female Mareanie
+0748	Male Toxapex
+0748	Shiny Male Toxapex
+0748	Female Toxapex
+0748	Shiny Female Toxapex
+0749	Male Mudbray
+0749	Shiny Male Mudbray
+0749	Female Mudbray
+0749	Shiny Female Mudbray
+0750	Male Mudsdale
+0750	Shiny Male Mudsdale
+0750	Female Mudsdale
+0750	Shiny Female Mudsdale
+0751	Male Dewpider
+0751	Shiny Male Dewpider
+0751	Female Dewpider
+0751	Shiny Female Dewpider
+0752	Male Araquanid
+0752	Shiny Male Araquanid
+0752	Female Araquanid
+0752	Shiny Female Araquanid
+0753	Male Fomantis
+0753	Shiny Male Fomantis
+0753	Female Fomantis
+0753	Shiny Female Fomantis
+0754	Male Lurantis
+0754	Shiny Male Lurantis
+0754	Female Lurantis
+0754	Shiny Female Lurantis
+0755	Male Morelull
+0755	Shiny Male Morelull
+0755	Female Morelull
+0755	Shiny Female Morelull
+0756	Male Shiinotic
+0756	Shiny Male Shiinotic
+0756	Female Shiinotic
+0756	Shiny Female Shiinotic
+0757	Male Salandit
+0757	Shiny Male Salandit
+0757	Female Salandit
+0757	Shiny Female Salandit
+0758	Female Salazzle
+0758	Shiny Female Salazzle
+0759	Male Stufful
+0759	Shiny Male Stufful
+0759	Female Stufful
+0759	Shiny Female Stufful
+0760	Male Bewear
+0760	Shiny Male Bewear
+0760	Female Bewear
+0760	Shiny Female Bewear
+0761	Female Bounsweet
+0761	Shiny Female Bounsweet
+0762	Female Steenee
+0762	Shiny Female Steenee
+0763	Female Tsareena
+0763	Shiny Female Tsareena
+0764	Male Comfey
+0764	Shiny Male Comfey
+0764	Female Comfey
+0764	Shiny Female Comfey
+0765	Male Oranguru
+0765	Shiny Male Oranguru
+0765	Female Oranguru
+0765	Shiny Female Oranguru
+0766	Male Passimian
+0766	Shiny Male Passimian
+0766	Female Passimian
+0766	Shiny Female Passimian
+0767	Male Wimpod
+0767	Shiny Male Wimpod
+0767	Female Wimpod
+0767	Shiny Female Wimpod
+0768	Male Golisopod
+0768	Shiny Male Golisopod
+0768	Female Golisopod
+0768	Shiny Female Golisopod
+0769	Male Sandygast
+0769	Shiny Male Sandygast
+0769	Female Sandygast
+0769	Shiny Female Sandygast
+0770	Male Palossand
+0770	Shiny Male Palossand
+0770	Female Palossand
+0770	Shiny Female Palossand
+0771	Male Pyukumuku
+0771	Shiny Male Pyukumuku
+0771	Female Pyukumuku
+0771	Shiny Female Pyukumuku
+0772	Male Type: Null
+0772	Shiny Male Type: Null
+0772	Female Type: Null
+0772	Shiny Female Type: Null
+0773	Silvally
+0774	Minior
+0774	Male Meteor Form
+0774	Shiny Male Meteor Form
+0774	Female Meteor Form
+0774	Shiny Female Meteor Form
+0774	Male Core Form
+0774	Shiny Male Core Form
+0774	Female Core Form
+0774	Shiny Female Core Form
+0775	Male Komala
+0775	Shiny Male Komala
+0775	Female Komala
+0775	Shiny Female Komala
+0776	Male Turtonator
+0776	Shiny Male Turtonator
+0776	Female Turtonator
+0776	Shiny Female Turtonator
+0777	Male Togedemaru
+0777	Shiny Male Togedemaru
+0777	Female Togedemaru
+0777	Shiny Female Togedemaru
+0778	Male Mimikyu
+0778	Shiny Male Mimikyu
+0778	Female Mimikyu
+0778	Shiny Female Mimikyu
+0779	Male Bruxish
+0779	Shiny Male Bruxish
+0779	Female Bruxish
+0779	Shiny Female Bruxish
+0780	Male Drampa
+0780	Shiny Male Drampa
+0780	Female Drampa
+0780	Shiny Female Drampa
+0781	Dhelmise
+0782	Male Jangmo-o
+0782	Shiny Male Jangmo-o
+0782	Female Jangmo-o
+0782	Shiny Female Jangmo-o
+0783	Male Hakamo-o
+0783	Shiny Male Hakamo-o
+0783	Female Hakamo-o
+0783	Shiny Female Hakamo-o
+0784	Male Kommo-o
+0784	Shiny Male Kommo-o
+0784	Female Kommo-o
+0784	Shiny Female Kommo-o
+0785	Tapu Koko
+0786	Tapu Lele
+0787	Tapu Bulu
+0788	Tapu Fini
+0789	Cosmog
+0790	Cosmoem
+0791	Solgaleo
+0792	Lunala
+0793	Nihilego
+0794	Buzzwole
+0795	Pheromosa
+0796	Xurkitree
+0797	Celesteela
+0798	Kartana
+0799	Guzzlord
+0800	Necrozma
+0800	Male Dusk Mane Necrozma
+0800	Shiny Male Dusk Mane Necrozma
+0800	Female Dusk Mane Necrozma
+0800	Shiny Female Dusk Mane Necrozma
+0800	Male Dawn Wings Necrozma
+0800	Shiny Male Dawn Wings Necrozma
+0800	Female Dawn Wings Necrozma
+0800	Shiny Female Dawn Wings Necrozma
+0800	Male Ultra Necrozma
+0800	Shiny Male Ultra Necrozma
+0800	Female Ultra Necrozma
+0800	Shiny Female Ultra Necrozma
+0801	Magearna
+0802	Marshadow
+0803	Poipole
+0804	Naganadel
+0805	Stakataka
+0806	Blacephalon
+0807	Zeraora
+0808	Meltan
+0809	Melmetal
+0810	Male Grookey
+0810	Shiny Male Grookey
+0810	Female Grookey
+0810	Shiny Female Grookey
+0811	Male Thwackey
+0811	Shiny Male Thwackey
+0811	Female Thwackey
+0811	Shiny Female Thwackey
+0812	Male Rillaboom
+0812	Shiny Male Rillaboom
+0812	Female Rillaboom
+0812	Shiny Female Rillaboom
+0813	Male Scorbunny
+0813	Shiny Male Scorbunny
+0813	Female Scorbunny
+0813	Shiny Female Scorbunny
+0814	Male Raboot
+0814	Shiny Male Raboot
+0814	Female Raboot
+0814	Shiny Female Raboot
+0815	Male Cinderace
+0815	Shiny Male Cinderace
+0815	Female Cinderace
+0815	Shiny Female Cinderace
+0816	Male Sobble
+0816	Shiny Male Sobble
+0816	Female Sobble
+0816	Shiny Female Sobble
+0817	Male Drizzile
+0817	Shiny Male Drizzile
+0817	Female Drizzile
+0817	Shiny Female Drizzile
+0818	Male Inteleon
+0818	Shiny Male Inteleon
+0818	Female Inteleon
+0818	Shiny Female Inteleon
+0819	Male Skwovet
+0819	Shiny Male Skwovet
+0819	Female Skwovet
+0819	Shiny Female Skwovet
+0820	Male Greedent
+0820	Shiny Male Greedent
+0820	Female Greedent
+0820	Shiny Female Greedent
+0821	Male Rookidee
+0821	Shiny Male Rookidee
+0821	Female Rookidee
+0821	Shiny Female Rookidee
+0822	Male Corvisquire
+0822	Shiny Male Corvisquire
+0822	Female Corvisquire
+0822	Shiny Female Corvisquire
+0823	Male Corviknight
+0823	Shiny Male Corviknight
+0823	Female Corviknight
+0823	Shiny Female Corviknight
+0824	Male Blipbug
+0824	Shiny Male Blipbug
+0824	Female Blipbug
+0824	Shiny Female Blipbug
+0825	Male Dottler
+0825	Shiny Male Dottler
+0825	Female Dottler
+0825	Shiny Female Dottler
+0826	Male Orbeetle
+0826	Shiny Male Orbeetle
+0826	Female Orbeetle
+0826	Shiny Female Orbeetle
+0827	Male Nickit
+0827	Shiny Male Nickit
+0827	Female Nickit
+0827	Shiny Female Nickit
+0828	Male Thievul
+0828	Shiny Male Thievul
+0828	Female Thievul
+0828	Shiny Female Thievul
+0829	Male Gossifleur
+0829	Shiny Male Gossifleur
+0829	Female Gossifleur
+0829	Shiny Female Gossifleur
+0830	Male Eldegoss
+0830	Shiny Male Eldegoss
+0830	Female Eldegoss
+0830	Shiny Female Eldegoss
+0831	Male Wooloo
+0831	Shiny Male Wooloo
+0831	Female Wooloo
+0831	Shiny Female Wooloo
+0832	Male Dubwool
+0832	Shiny Male Dubwool
+0832	Female Dubwool
+0832	Shiny Female Dubwool
+0833	Male Chewtle
+0833	Shiny Male Chewtle
+0833	Female Chewtle
+0833	Shiny Female Chewtle
+0834	Male Drednaw
+0834	Shiny Male Drednaw
+0834	Female Drednaw
+0834	Shiny Female Drednaw
+0835	Male Yamper
+0835	Shiny Male Yamper
+0835	Female Yamper
+0835	Shiny Female Yamper
+0836	Male Boltund
+0836	Shiny Male Boltund
+0836	Female Boltund
+0836	Shiny Female Boltund
+0837	Male Rolycoly
+0837	Shiny Male Rolycoly
+0837	Female Rolycoly
+0837	Shiny Female Rolycoly
+0838	Male Carkol
+0838	Shiny Male Carkol
+0838	Female Carkol
+0838	Shiny Female Carkol
+0839	Male Coalossal
+0839	Shiny Male Coalossal
+0839	Female Coalossal
+0839	Shiny Female Coalossal
+0840	Male Applin
+0840	Shiny Male Applin
+0840	Female Applin
+0840	Shiny Female Applin
+0841	Male Flapple
+0841	Shiny Male Flapple
+0841	Female Flapple
+0841	Shiny Female Flapple
+0842	Male Appletun
+0842	Shiny Male Appletun
+0842	Female Appletun
+0842	Shiny Female Appletun
+0843	Male Silicobra
+0843	Shiny Male Silicobra
+0843	Female Silicobra
+0843	Shiny Female Silicobra
+0844	Male Sandaconda
+0844	Shiny Male Sandaconda
+0844	Female Sandaconda
+0844	Shiny Female Sandaconda
+0845	Male Cramorant
+0845	Shiny Male Cramorant
+0845	Female Cramorant
+0845	Shiny Female Cramorant
+0846	Male Arrokuda
+0846	Shiny Male Arrokuda
+0846	Female Arrokuda
+0846	Shiny Female Arrokuda
+0847	Male Barraskewda
+0847	Shiny Male Barraskewda
+0847	Female Barraskewda
+0847	Shiny Female Barraskewda
+0848	Male Toxel
+0848	Shiny Male Toxel
+0848	Female Toxel
+0848	Shiny Female Toxel
+0849	Male Toxtricity
+0849	Shiny Male Toxtricity
+0849	Female Toxtricity
+0849	Shiny Female Toxtricity
+0849	Male Amped Form
+0849	Shiny Male Amped Form
+0849	Female Amped Form
+0849	Shiny Female Amped Form
+0849	Male Low Key Form
+0849	Shiny Male Low Key Form
+0849	Female Low Key Form
+0849	Shiny Female Low Key Form
+0850	Male Sizzlipede
+0850	Shiny Male Sizzlipede
+0850	Female Sizzlipede
+0850	Shiny Female Sizzlipede
+0851	Male Centiskorch
+0851	Shiny Male Centiskorch
+0851	Female Centiskorch
+0851	Shiny Female Centiskorch
+0852	Male Clobbopus
+0852	Shiny Male Clobbopus
+0852	Female Clobbopus
+0852	Shiny Female Clobbopus
+0853	Male Grapploct
+0853	Shiny Male Grapploct
+0853	Female Grapploct
+0853	Shiny Female Grapploct
+0854	Sinistea
+0855	Polteageist
+0856	Female Hatenna
+0856	Shiny Female Hatenna
+0857	Female Hattrem
+0857	Shiny Female Hattrem
+0858	Female Hatterene
+0858	Shiny Female Hatterene
+0859	Male Impidimp
+0859	Shiny Male Impidimp
+0860	Male Morgrem
+0860	Shiny Male Morgrem
+0861	Male Grimmsnarl
+0861	Shiny Male Grimmsnarl
+0862	Male Obstagoon
+0862	Shiny Male Obstagoon
+0862	Female Obstagoon
+0862	Shiny Female Obstagoon
+0863	Male Perrserker
+0863	Shiny Male Perrserker
+0863	Female Perrserker
+0863	Shiny Female Perrserker
+0864	Male Cursola
+0864	Shiny Male Cursola
+0864	Female Cursola
+0864	Shiny Female Cursola
+0865	Male Sirfetch'd
+0865	Shiny Male Sirfetch'd
+0865	Female Sirfetch'd
+0865	Shiny Female Sirfetch'd
+0866	Male Mr. Rime
+0866	Shiny Male Mr. Rime
+0866	Female Mr. Rime
+0866	Shiny Female Mr. Rime
+0867	Male Runerigus
+0867	Shiny Male Runerigus
+0867	Female Runerigus
+0867	Shiny Female Runerigus
+0868	Female Milcery
+0868	Shiny Female Milcery
+0869	Female Alcremie
+0869	Shiny Female Alcremie
+0870	Falinks
+0871	Male Pincurchin
+0871	Shiny Male Pincurchin
+0871	Female Pincurchin
+0871	Shiny Female Pincurchin
+0872	Male Snom
+0872	Shiny Male Snom
+0872	Female Snom
+0872	Shiny Female Snom
+0873	Male Frosmoth
+0873	Shiny Male Frosmoth
+0873	Female Frosmoth
+0873	Shiny Female Frosmoth
+0874	Male Stonjourner
+0874	Shiny Male Stonjourner
+0874	Female Stonjourner
+0874	Shiny Female Stonjourner
+0875	Male Eiscue
+0875	Shiny Male Eiscue
+0875	Female Eiscue
+0875	Shiny Female Eiscue
+0875	Male Ice Face
+0875	Shiny Male Ice Face
+0875	Female Ice Face
+0875	Shiny Female Ice Face
+0875	Male Noice Face
+0875	Shiny Male Noice Face
+0875	Female Noice Face
+0875	Shiny Female Noice Face
+0876	Male Indeedee
+0876	Shiny Male Indeedee
+0876	Female Indeedee
+0876	Shiny Female Indeedee
+0876	Male Male
+0876	Shiny Male Male
+0876	Female Male
+0876	Shiny Female Male
+0876	Male Female
+0876	Shiny Male Female
+0876	Female Female
+0876	Shiny Female Female
+0877	Male Morpeko
+0877	Shiny Male Morpeko
+0877	Female Morpeko
+0877	Shiny Female Morpeko
+0877	Male Full Belly Mode
+0877	Shiny Male Full Belly Mode
+0877	Female Full Belly Mode
+0877	Shiny Female Full Belly Mode
+0877	Male Hangry Mode
+0877	Shiny Male Hangry Mode
+0877	Female Hangry Mode
+0877	Shiny Female Hangry Mode
+0878	Male Cufant
+0878	Shiny Male Cufant
+0878	Female Cufant
+0878	Shiny Female Cufant
+0879	Male Copperajah
+0879	Shiny Male Copperajah
+0879	Female Copperajah
+0879	Shiny Female Copperajah
+0880	Dracozolt
+0881	Arctozolt
+0882	Dracovish
+0883	Arctovish
+0884	Male Duraludon
+0884	Shiny Male Duraludon
+0884	Female Duraludon
+0884	Shiny Female Duraludon
+0885	Male Dreepy
+0885	Shiny Male Dreepy
+0885	Female Dreepy
+0885	Shiny Female Dreepy
+0886	Male Drakloak
+0886	Shiny Male Drakloak
+0886	Female Drakloak
+0886	Shiny Female Drakloak
+0887	Male Dragapult
+0887	Shiny Male Dragapult
+0887	Female Dragapult
+0887	Shiny Female Dragapult
+0888	Zacian
+0888	Male Hero of Many Battles
+0888	Shiny Male Hero of Many Battles
+0888	Female Hero of Many Battles
+0888	Shiny Female Hero of Many Battles
+0888	Male Crowned Sword
+0888	Shiny Male Crowned Sword
+0888	Female Crowned Sword
+0888	Shiny Female Crowned Sword
+0889	Zamazenta
+0889	Male Hero of Many Battles
+0889	Shiny Male Hero of Many Battles
+0889	Female Hero of Many Battles
+0889	Shiny Female Hero of Many Battles
+0889	Male Crowned Shield
+0889	Shiny Male Crowned Shield
+0889	Female Crowned Shield
+0889	Shiny Female Crowned Shield
+0890	Eternatus
+0890	Male Eternamax
+0890	Shiny Male Eternamax
+0890	Female Eternamax
+0890	Shiny Female Eternamax
+0891	Male Kubfu
+0891	Shiny Male Kubfu
+0891	Female Kubfu
+0891	Shiny Female Kubfu
+0892	Male Urshifu
+0892	Shiny Male Urshifu
+0892	Female Urshifu
+0892	Shiny Female Urshifu
+0892	Male Single Strike Style
+0892	Shiny Male Single Strike Style
+0892	Female Single Strike Style
+0892	Shiny Female Single Strike Style
+0892	Male Rapid Strike Style
+0892	Shiny Male Rapid Strike Style
+0892	Female Rapid Strike Style
+0892	Shiny Female Rapid Strike Style
+0893	Zarude
+0894	Regieleki
+0895	Regidrago
+0896	Glastrier
+0897	Spectrier
+0898	Calyrex
+0898	Male Ice Rider
+0898	Shiny Male Ice Rider
+0898	Female Ice Rider
+0898	Shiny Female Ice Rider
+0898	Male Shadow Rider
+0898	Shiny Male Shadow Rider
+0898	Female Shadow Rider
+0898	Shiny Female Shadow Rider
+0899	Male Wyrdeer
+0899	Shiny Male Wyrdeer
+0899	Female Wyrdeer
+0899	Shiny Female Wyrdeer
+0900	Male Kleavor
+0900	Shiny Male Kleavor
+0900	Female Kleavor
+0900	Shiny Female Kleavor
+0901	Male Ursaluna
+0901	Shiny Male Ursaluna
+0901	Female Ursaluna
+0901	Shiny Female Ursaluna
+0901	Male Bloodmoon
+0901	Shiny Male Bloodmoon
+0901	Female Bloodmoon
+0901	Shiny Female Bloodmoon
+0902	Male Basculegion
+0902	Shiny Male Basculegion
+0902	Female Basculegion
+0902	Shiny Female Basculegion
+0902	Male Male
+0902	Shiny Male Male
+0902	Female Male
+0902	Shiny Female Male
+0902	Male Female
+0902	Shiny Male Female
+0902	Female Female
+0902	Shiny Female Female
+0903	Male Sneasler
+0903	Shiny Male Sneasler
+0903	Female Sneasler
+0903	Shiny Female Sneasler
+0904	Male Overqwil
+0904	Shiny Male Overqwil
+0904	Female Overqwil
+0904	Shiny Female Overqwil
+0905	Male Enamorus
+0905	Shiny Male Enamorus
+0905	Female Enamorus
+0905	Shiny Female Enamorus
+0905	Male Incarnate Forme
+0905	Shiny Male Incarnate Forme
+0905	Female Incarnate Forme
+0905	Shiny Female Incarnate Forme
+0905	Male Therian Forme
+0905	Shiny Male Therian Forme
+0905	Female Therian Forme
+0905	Shiny Female Therian Forme
+0906	Male Sprigatito
+0906	Shiny Male Sprigatito
+0906	Female Sprigatito
+0906	Shiny Female Sprigatito
+0907	Male Floragato
+0907	Shiny Male Floragato
+0907	Female Floragato
+0907	Shiny Female Floragato
+0908	Male Meowscarada
+0908	Shiny Male Meowscarada
+0908	Female Meowscarada
+0908	Shiny Female Meowscarada
+0909	Male Fuecoco
+0909	Shiny Male Fuecoco
+0909	Female Fuecoco
+0909	Shiny Female Fuecoco
+0910	Male Crocalor
+0910	Shiny Male Crocalor
+0910	Female Crocalor
+0910	Shiny Female Crocalor
+0911	Male Skeledirge
+0911	Shiny Male Skeledirge
+0911	Female Skeledirge
+0911	Shiny Female Skeledirge
+0912	Male Quaxly
+0912	Shiny Male Quaxly
+0912	Female Quaxly
+0912	Shiny Female Quaxly
+0913	Male Quaxwell
+0913	Shiny Male Quaxwell
+0913	Female Quaxwell
+0913	Shiny Female Quaxwell
+0914	Male Quaquaval
+0914	Shiny Male Quaquaval
+0914	Female Quaquaval
+0914	Shiny Female Quaquaval
+0915	Male Lechonk
+0915	Shiny Male Lechonk
+0915	Female Lechonk
+0915	Shiny Female Lechonk
+0916	Male Oinkologne
+0916	Shiny Male Oinkologne
+0916	Female Oinkologne
+0916	Shiny Female Oinkologne
+0916	Male Male
+0916	Shiny Male Male
+0916	Female Male
+0916	Shiny Female Male
+0916	Male Female
+0916	Shiny Male Female
+0916	Female Female
+0916	Shiny Female Female
+0917	Male Tarountula
+0917	Shiny Male Tarountula
+0917	Female Tarountula
+0917	Shiny Female Tarountula
+0918	Male Spidops
+0918	Shiny Male Spidops
+0918	Female Spidops
+0918	Shiny Female Spidops
+0919	Male Nymble
+0919	Shiny Male Nymble
+0919	Female Nymble
+0919	Shiny Female Nymble
+0920	Male Lokix
+0920	Shiny Male Lokix
+0920	Female Lokix
+0920	Shiny Female Lokix
+0921	Male Pawmi
+0921	Shiny Male Pawmi
+0921	Female Pawmi
+0921	Shiny Female Pawmi
+0922	Male Pawmo
+0922	Shiny Male Pawmo
+0922	Female Pawmo
+0922	Shiny Female Pawmo
+0923	Male Pawmot
+0923	Shiny Male Pawmot
+0923	Female Pawmot
+0923	Shiny Female Pawmot
+0924	Tandemaus
+0925	Male Maushold
+0925	Shiny Male Maushold
+0925	Female Maushold
+0925	Shiny Female Maushold
+0925	Male Family of Four
+0925	Shiny Male Family of Four
+0925	Female Family of Four
+0925	Shiny Female Family of Four
+0925	Male Family of Three
+0925	Shiny Male Family of Three
+0925	Female Family of Three
+0925	Shiny Female Family of Three
+0926	Male Fidough
+0926	Shiny Male Fidough
+0926	Female Fidough
+0926	Shiny Female Fidough
+0927	Male Dachsbun
+0927	Shiny Male Dachsbun
+0927	Female Dachsbun
+0927	Shiny Female Dachsbun
+0928	Male Smoliv
+0928	Shiny Male Smoliv
+0928	Female Smoliv
+0928	Shiny Female Smoliv
+0929	Male Dolliv
+0929	Shiny Male Dolliv
+0929	Female Dolliv
+0929	Shiny Female Dolliv
+0930	Male Arboliva
+0930	Shiny Male Arboliva
+0930	Female Arboliva
+0930	Shiny Female Arboliva
+0931	Male Squawkabilly
+0931	Shiny Male Squawkabilly
+0931	Female Squawkabilly
+0931	Shiny Female Squawkabilly
+0931	Male Green Plumage
+0931	Shiny Male Green Plumage
+0931	Female Green Plumage
+0931	Shiny Female Green Plumage
+0931	Male Blue Plumage
+0931	Shiny Male Blue Plumage
+0931	Female Blue Plumage
+0931	Shiny Female Blue Plumage
+0931	Male Yellow Plumage
+0931	Shiny Male Yellow Plumage
+0931	Female Yellow Plumage
+0931	Shiny Female Yellow Plumage
+0931	Male White Plumage
+0931	Shiny Male White Plumage
+0931	Female White Plumage
+0931	Shiny Female White Plumage
+0932	Male Nacli
+0932	Shiny Male Nacli
+0932	Female Nacli
+0932	Shiny Female Nacli
+0933	Male Naclstack
+0933	Shiny Male Naclstack
+0933	Female Naclstack
+0933	Shiny Female Naclstack
+0934	Male Garganacl
+0934	Shiny Male Garganacl
+0934	Female Garganacl
+0934	Shiny Female Garganacl
+0935	Male Charcadet
+0935	Shiny Male Charcadet
+0935	Female Charcadet
+0935	Shiny Female Charcadet
+0936	Male Armarouge
+0936	Shiny Male Armarouge
+0936	Female Armarouge
+0936	Shiny Female Armarouge
+0937	Male Ceruledge
+0937	Shiny Male Ceruledge
+0937	Female Ceruledge
+0937	Shiny Female Ceruledge
+0938	Male Tadbulb
+0938	Shiny Male Tadbulb
+0938	Female Tadbulb
+0938	Shiny Female Tadbulb
+0939	Male Bellibolt
+0939	Shiny Male Bellibolt
+0939	Female Bellibolt
+0939	Shiny Female Bellibolt
+0940	Male Wattrel
+0940	Shiny Male Wattrel
+0940	Female Wattrel
+0940	Shiny Female Wattrel
+0941	Male Kilowattrel
+0941	Shiny Male Kilowattrel
+0941	Female Kilowattrel
+0941	Shiny Female Kilowattrel
+0942	Male Maschiff
+0942	Shiny Male Maschiff
+0942	Female Maschiff
+0942	Shiny Female Maschiff
+0943	Male Mabosstiff
+0943	Shiny Male Mabosstiff
+0943	Female Mabosstiff
+0943	Shiny Female Mabosstiff
+0944	Male Shroodle
+0944	Shiny Male Shroodle
+0944	Female Shroodle
+0944	Shiny Female Shroodle
+0945	Male Grafaiai
+0945	Shiny Male Grafaiai
+0945	Female Grafaiai
+0945	Shiny Female Grafaiai
+0946	Male Bramblin
+0946	Shiny Male Bramblin
+0946	Female Bramblin
+0946	Shiny Female Bramblin
+0947	Male Brambleghast
+0947	Shiny Male Brambleghast
+0947	Female Brambleghast
+0947	Shiny Female Brambleghast
+0948	Male Toedscool
+0948	Shiny Male Toedscool
+0948	Female Toedscool
+0948	Shiny Female Toedscool
+0949	Male Toedscruel
+0949	Shiny Male Toedscruel
+0949	Female Toedscruel
+0949	Shiny Female Toedscruel
+0950	Male Klawf
+0950	Shiny Male Klawf
+0950	Female Klawf
+0950	Shiny Female Klawf
+0951	Male Capsakid
+0951	Shiny Male Capsakid
+0951	Female Capsakid
+0951	Shiny Female Capsakid
+0952	Male Scovillain
+0952	Shiny Male Scovillain
+0952	Female Scovillain
+0952	Shiny Female Scovillain
+0953	Male Rellor
+0953	Shiny Male Rellor
+0953	Female Rellor
+0953	Shiny Female Rellor
+0954	Male Rabsca
+0954	Shiny Male Rabsca
+0954	Female Rabsca
+0954	Shiny Female Rabsca
+0955	Male Flittle
+0955	Shiny Male Flittle
+0955	Female Flittle
+0955	Shiny Female Flittle
+0956	Male Espathra
+0956	Shiny Male Espathra
+0956	Female Espathra
+0956	Shiny Female Espathra
+0957	Female Tinkatink
+0957	Shiny Female Tinkatink
+0958	Female Tinkatuff
+0958	Shiny Female Tinkatuff
+0959	Female Tinkaton
+0959	Shiny Female Tinkaton
+0960	Male Wiglett
+0960	Shiny Male Wiglett
+0960	Female Wiglett
+0960	Shiny Female Wiglett
+0961	Male Wugtrio
+0961	Shiny Male Wugtrio
+0961	Female Wugtrio
+0961	Shiny Female Wugtrio
+0962	Male Bombirdier
+0962	Shiny Male Bombirdier
+0962	Female Bombirdier
+0962	Shiny Female Bombirdier
+0963	Male Finizen
+0963	Shiny Male Finizen
+0963	Female Finizen
+0963	Shiny Female Finizen
+0964	Male Palafin
+0964	Shiny Male Palafin
+0964	Female Palafin
+0964	Shiny Female Palafin
+0964	Male Zero Form
+0964	Shiny Male Zero Form
+0964	Female Zero Form
+0964	Shiny Female Zero Form
+0964	Male Hero Form
+0964	Shiny Male Hero Form
+0964	Female Hero Form
+0964	Shiny Female Hero Form
+0965	Male Varoom
+0965	Shiny Male Varoom
+0965	Female Varoom
+0965	Shiny Female Varoom
+0966	Male Revavroom
+0966	Shiny Male Revavroom
+0966	Female Revavroom
+0966	Shiny Female Revavroom
+0967	Male Cyclizar
+0967	Shiny Male Cyclizar
+0967	Female Cyclizar
+0967	Shiny Female Cyclizar
+0968	Male Orthworm
+0968	Shiny Male Orthworm
+0968	Female Orthworm
+0968	Shiny Female Orthworm
+0969	Male Glimmet
+0969	Shiny Male Glimmet
+0969	Female Glimmet
+0969	Shiny Female Glimmet
+0970	Male Glimmora
+0970	Shiny Male Glimmora
+0970	Female Glimmora
+0970	Shiny Female Glimmora
+0971	Male Greavard
+0971	Shiny Male Greavard
+0971	Female Greavard
+0971	Shiny Female Greavard
+0972	Male Houndstone
+0972	Shiny Male Houndstone
+0972	Female Houndstone
+0972	Shiny Female Houndstone
+0973	Male Flamigo
+0973	Shiny Male Flamigo
+0973	Female Flamigo
+0973	Shiny Female Flamigo
+0974	Male Cetoddle
+0974	Shiny Male Cetoddle
+0974	Female Cetoddle
+0974	Shiny Female Cetoddle
+0975	Male Cetitan
+0975	Shiny Male Cetitan
+0975	Female Cetitan
+0975	Shiny Female Cetitan
+0976	Male Veluza
+0976	Shiny Male Veluza
+0976	Female Veluza
+0976	Shiny Female Veluza
+0977	Male Dondozo
+0977	Shiny Male Dondozo
+0977	Female Dondozo
+0977	Shiny Female Dondozo
+0978	Male Tatsugiri
+0978	Shiny Male Tatsugiri
+0978	Female Tatsugiri
+0978	Shiny Female Tatsugiri
+0978	Male Curly Form
+0978	Shiny Male Curly Form
+0978	Female Curly Form
+0978	Shiny Female Curly Form
+0978	Male Droopy Form
+0978	Shiny Male Droopy Form
+0978	Female Droopy Form
+0978	Shiny Female Droopy Form
+0978	Male Stretchy Form
+0978	Shiny Male Stretchy Form
+0978	Female Stretchy Form
+0978	Shiny Female Stretchy Form
+0979	Male Annihilape
+0979	Shiny Male Annihilape
+0979	Female Annihilape
+0979	Shiny Female Annihilape
+0980	Male Clodsire
+0980	Shiny Male Clodsire
+0980	Female Clodsire
+0980	Shiny Female Clodsire
+0981	Male Farigiraf
+0981	Shiny Male Farigiraf
+0981	Female Farigiraf
+0981	Shiny Female Farigiraf
+0982	Male Dudunsparce
+0982	Shiny Male Dudunsparce
+0982	Female Dudunsparce
+0982	Shiny Female Dudunsparce
+0982	Male Two-Segment Form
+0982	Shiny Male Two-Segment Form
+0982	Female Two-Segment Form
+0982	Shiny Female Two-Segment Form
+0982	Male Three-Segment Form
+0982	Shiny Male Three-Segment Form
+0982	Female Three-Segment Form
+0982	Shiny Female Three-Segment Form
+0983	Male Kingambit
+0983	Shiny Male Kingambit
+0983	Female Kingambit
+0983	Shiny Female Kingambit
+0984	Great Tusk
+0985	Scream Tail
+0986	Brute Bonnet
+0987	Flutter Mane
+0988	Slither Wing
+0989	Sandy Shocks
+0990	Iron Treads
+0991	Iron Bundle
+0992	Iron Hands
+0993	Iron Jugulis
+0994	Iron Moth
+0995	Iron Thorns
+0996	Male Frigibax
+0996	Shiny Male Frigibax
+0996	Female Frigibax
+0996	Shiny Female Frigibax
+0997	Male Arctibax
+0997	Shiny Male Arctibax
+0997	Female Arctibax
+0997	Shiny Female Arctibax
+0998	Male Baxcalibur
+0998	Shiny Male Baxcalibur
+0998	Female Baxcalibur
+0998	Shiny Female Baxcalibur
+0999	Male Gimmighoul
+0999	Shiny Male Gimmighoul
+0999	Female Gimmighoul
+0999	Shiny Female Gimmighoul
+0999	Male Chest Form
+0999	Shiny Male Chest Form
+0999	Female Chest Form
+0999	Shiny Female Chest Form
+0999	Male Roaming Form
+0999	Shiny Male Roaming Form
+0999	Female Roaming Form
+0999	Shiny Female Roaming Form
+1000	Gholdengo
+1001	Wo-Chien
+1002	Chien-Pao
+1003	Ting-Lu
+1004	Chi-Yu
+1005	Roaring Moon
+1006	Iron Valiant
+1007	Koraidon
+1008	Miraidon
+1009	Walking Wake
+1010	Iron Leaves
+1011	Male Dipplin
+1011	Shiny Male Dipplin
+1011	Female Dipplin
+1011	Shiny Female Dipplin
+1012	Poltchageist
+1013	Sinistcha
+1014	Male Okidogi
+1014	Shiny Male Okidogi
+1015	Male Munkidori
+1015	Shiny Male Munkidori
+1016	Male Fezandipiti
+1016	Shiny Male Fezandipiti
+1017	Female Ogerpon
+1017	Shiny Female Ogerpon
+1017	Male Teal Mask
+1017	Shiny Male Teal Mask
+1017	Female Teal Mask
+1017	Shiny Female Teal Mask
+1017	Male Wellspring Mask
+1017	Shiny Male Wellspring Mask
+1017	Female Wellspring Mask
+1017	Shiny Female Wellspring Mask
+1017	Male Hearthflame Mask
+1017	Shiny Male Hearthflame Mask
+1017	Female Hearthflame Mask
+1017	Shiny Female Hearthflame Mask
+1017	Male Cornerstone Mask
+1017	Shiny Male Cornerstone Mask
+1017	Female Cornerstone Mask
+1017	Shiny Female Cornerstone Mask
+1018	Male Archaludon
+1018	Shiny Male Archaludon
+1018	Female Archaludon
+1018	Shiny Female Archaludon
+1019	Male Hydrapple
+1019	Shiny Male Hydrapple
+1019	Female Hydrapple
+1019	Shiny Female Hydrapple
+1020	Gouging Fire
+1021	Raging Bolt
+1022	Iron Boulder
+1023	Iron Crown
+1024	Male Terapagos
+1024	Shiny Male Terapagos
+1024	Male Normal Form
+1024	Shiny Male Normal Form
+1024	Female Normal Form
+1024	Shiny Female Normal Form
+1024	Male Terastal Form
+1024	Shiny Male Terastal Form
+1024	Female Terastal Form
+1024	Shiny Female Terastal Form
+1024	Male Stellar Form
+1024	Shiny Male Stellar Form
+1024	Female Stellar Form
+1024	Shiny Female Stellar Form
+1025	Pecharunt
